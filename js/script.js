@@ -9,7 +9,7 @@
   // Constants & Company Details
   const COMPANY_CONFIG = {
     name: 'A2E Power System',
-    primaryWhatsApp: '919566380232', // Main Contact / Emergency
+    primaryWhatsApp: '919940968373', // Primary WhatsApp Number
     supportWhatsApp: '919940968373', // Engineering / Support
     emergencyPhone: '+91 95663 80232',
     primaryEmail: 'a2epowersystem@outlook.com'
@@ -93,7 +93,11 @@
    * Format WhatsApp Enquiry Message according to standard template
    */
   function buildWhatsAppMessage(data) {
-    return `Hello A2E Power System,\n\nI would like to make an enquiry.\n\nName: ${data.name}\nMobile: ${data.phone}\nEmail: ${data.email}\nCompany: ${data.company}\nSubject: ${data.subject}\nLocation: ${data.location}\n\nMessage:\n${data.message}\n\nPlease contact me regarding my enquiry.\n\nThank you.`;
+    const emailVal = data.email || 'Not provided';
+    const subjectVal = data.subject || 'General Enquiry';
+    const locationVal = data.location || 'Not provided';
+    const messageVal = data.message || 'Please contact me regarding my enquiry.';
+    return `Hello A2E Power System,\n\nI would like to make an enquiry.\n\nName: ${data.name}\nMobile: ${data.phone}\nEmail: ${emailVal}\nCompany: ${data.company}\nSubject: ${subjectVal}\nLocation: ${locationVal}\n\nMessage:\n${messageVal}\n\nPlease contact me regarding my enquiry.\n\nThank you.`;
   }
 
   /**
@@ -177,16 +181,18 @@
           clearFieldError(phoneInput);
         }
 
-        // 3. Email Address
+        // 3. Email Address (Optional - validate format only if entered)
         const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-        if (!data.email || !emailRegex.test(data.email)) {
+        if (data.email && !emailRegex.test(data.email)) {
           showFieldError(emailInput, 'Please enter a valid email address.');
           isValid = false;
-        } else {
-          clearFieldError(emailInput);
+        } else if (emailInput) {
+          emailInput.classList.remove('is-invalid');
+          if (data.email) emailInput.classList.add('is-valid');
+          else emailInput.classList.remove('is-valid');
         }
 
-        // 4. Company Name
+        // 4. Company Name (Required)
         if (!data.company) {
           showFieldError(companyInput, 'Please enter your company or organization name.');
           isValid = false;
@@ -194,28 +200,19 @@
           clearFieldError(companyInput);
         }
 
-        // 5. Subject
-        if (!data.subject) {
-          showFieldError(subjectInput, 'Please select or enter the subject of your enquiry.');
-          isValid = false;
-        } else {
-          clearFieldError(subjectInput);
+        // 5. Subject (Optional)
+        if (subjectInput) {
+          subjectInput.classList.remove('is-invalid');
         }
 
-        // 6. Location
-        if (!data.location) {
-          showFieldError(locationInput, 'Please enter your city/location (e.g. Hosur, Chennai, etc.).');
-          isValid = false;
-        } else {
-          clearFieldError(locationInput);
+        // 6. Location (Optional)
+        if (locationInput) {
+          locationInput.classList.remove('is-invalid');
         }
 
-        // 7. Message
-        if (!data.message || data.message.length < 5) {
-          showFieldError(messageInput, 'Please describe your requirement or query (at least 5 characters).');
-          isValid = false;
-        } else {
-          clearFieldError(messageInput);
+        // 7. Message (Optional)
+        if (messageInput) {
+          messageInput.classList.remove('is-invalid');
         }
 
         if (!isValid) {
