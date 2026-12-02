@@ -58,6 +58,8 @@ html {
   scroll-behavior: smooth;
   font-size: 16px;
   -webkit-text-size-adjust: 100%;
+  overflow-x: hidden;
+  max-width: 100%;
 }
 
 body {
@@ -66,6 +68,7 @@ body {
   background-color: var(--bg-white);
   line-height: 1.65;
   overflow-x: hidden;
+  max-width: 100%;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -215,9 +218,9 @@ img {
 
 .navbar-custom .nav-link {
   font-weight: 600;
-  font-size: 0.915rem;
+  font-size: 0.9rem;
   color: var(--navy);
-  padding: 0.45rem 0.8rem !important;
+  padding: 0.45rem 0.68rem !important;
   border-radius: var(--radius-sm);
   transition: var(--transition);
   white-space: nowrap !important;
@@ -228,6 +231,13 @@ img {
   min-height: 38px;
   line-height: 1;
   text-decoration: none;
+}
+
+.navbar-custom .btn-primary-custom,
+.navbar-custom .btn-whatsapp {
+  white-space: nowrap !important;
+  padding: 0.5rem 1.05rem;
+  min-height: 40px;
 }
 
 .navbar-custom .nav-link:hover {
@@ -521,6 +531,230 @@ img {
 .product-card .card-features li i {
   color: var(--primary);
   font-size: 0.85rem;
+}
+
+/* Showcase Catalog Cards (Reference Corporate Grid Design) */
+.catalog-section-divider {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  margin: 0.65rem auto 1rem;
+}
+
+.catalog-section-divider span {
+  display: block;
+  height: 2.5px;
+  border-radius: 2px;
+}
+
+.catalog-section-divider .line-1 {
+  width: 96px;
+  background-color: var(--primary);
+}
+
+.catalog-section-divider .line-2 {
+  width: 64px;
+  background-color: var(--navy);
+}
+
+.catalog-section-divider .line-3 {
+  width: 34px;
+  background-color: var(--primary);
+}
+
+.catalog-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(15, 34, 57, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  position: relative;
+  min-width: 0;
+}
+
+.catalog-card:hover,
+.catalog-card:focus-visible {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(15, 34, 57, 0.12);
+  border-color: rgba(var(--primary-rgb), 0.45);
+  outline: none;
+}
+
+.catalog-card-stage {
+  position: relative;
+  height: 190px;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 48px 12px 12px;
+  overflow: hidden;
+  min-width: 0;
+}
+
+.catalog-card-stage.is-wide {
+  padding: 10px 30px 14px 10px;
+}
+
+.catalog-card-stage img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  position: relative;
+  z-index: 1;
+  transition: transform 0.35s ease;
+}
+
+.catalog-card:hover .catalog-card-stage img {
+  transform: scale(1.04);
+}
+
+.catalog-swoosh {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 68%;
+  height: 58%;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.catalog-swoosh svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.catalog-swoosh-brand {
+  position: absolute;
+  right: 7px;
+  bottom: 5px;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  pointer-events: none;
+}
+
+.catalog-swoosh-icon-wrap {
+  background-color: #ffffff;
+  border-radius: 5px;
+  padding: 2px 4px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.catalog-swoosh-icon-wrap img {
+  width: 22px !important;
+  height: 22px !important;
+  object-fit: contain !important;
+  transform: none !important;
+}
+
+.catalog-swoosh-domain {
+  font-size: 0.54rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.94);
+  letter-spacing: 0.01em;
+  line-height: 1;
+  white-space: nowrap;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+}
+
+.catalog-hover-hint {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 4;
+  background-color: rgba(15, 34, 57, 0.85);
+  color: #ffffff;
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 0.22rem 0.55rem;
+  border-radius: 999px;
+  opacity: 0;
+  transform: translateY(-4px);
+  transition: opacity 0.22s ease, transform 0.22s ease;
+  pointer-events: none;
+}
+
+.catalog-card:hover .catalog-hover-hint {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.catalog-card-footer {
+  background-color: #ffffff;
+  border-top: 1px solid #f1f5f9;
+  padding: 0.72rem 0.6rem;
+  text-align: center;
+  min-height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-grow: 1;
+}
+
+.catalog-card-title {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--navy);
+  margin: 0;
+  line-height: 1.3;
+  transition: color 0.2s ease;
+}
+
+.catalog-card:hover .catalog-card-title {
+  color: var(--primary);
+}
+
+.allied-service-tile {
+  background-color: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  transition: var(--transition);
+  height: 100%;
+  text-decoration: none;
+}
+
+.allied-service-tile:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-color: rgba(var(--primary-rgb), 0.35);
+}
+
+.allied-service-icon {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border-radius: var(--radius-sm);
+  background-color: var(--primary-light);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  transition: var(--transition);
+}
+
+.allied-service-tile:hover .allied-service-icon {
+  background-color: var(--primary);
+  color: #ffffff;
 }
 
 /* Feature Icon Boxes */
@@ -1043,6 +1277,29 @@ img {
     height: 180px;
   }
 
+  .catalog-card-stage {
+    height: 165px;
+    padding: 10px 54px 10px 10px;
+  }
+
+  .catalog-card-stage.is-wide {
+    padding: 10px 34px 12px 10px;
+  }
+
+  .catalog-swoosh {
+    width: 56%;
+    height: 58%;
+  }
+
+  .catalog-swoosh-icon-wrap img {
+    width: 20px !important;
+    height: 20px !important;
+  }
+
+  .catalog-swoosh-domain {
+    font-size: 0.54rem;
+  }
+
   .spec-table th, .spec-table td {
     padding: 0.65rem 0.75rem;
     font-size: 0.85rem;
@@ -1128,5 +1385,46 @@ img {
 
   .cta-banner h2 {
     font-size: 1.65rem;
+  }
+
+  .catalog-card-stage {
+    height: 136px;
+    padding: 8px 42px 8px 8px;
+  }
+
+  .catalog-card-stage.is-wide {
+    padding: 8px 24px 10px 8px;
+  }
+
+  .catalog-swoosh {
+    width: 58%;
+    height: 55%;
+  }
+
+  .catalog-swoosh-brand {
+    right: 6px;
+    bottom: 5px;
+  }
+
+  .catalog-swoosh-icon-wrap {
+    padding: 2px 3px;
+  }
+
+  .catalog-swoosh-icon-wrap img {
+    width: 16px !important;
+    height: 16px !important;
+  }
+
+  .catalog-swoosh-domain {
+    display: none;
+  }
+
+  .catalog-card-footer {
+    padding: 0.58rem 0.45rem;
+    min-height: 46px;
+  }
+
+  .catalog-card-title {
+    font-size: 0.78rem;
   }
 }

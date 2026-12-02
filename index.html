@@ -249,220 +249,625 @@
     </div>
   </section>
 
-  <!-- Products & Services Section -->
+  <!-- Products & Services Showcase Section -->
   <section class="py-5 bg-light-alt" id="products-section">
     <div class="container">
-      <div class="text-center section-header">
-        <div class="badge-pill-custom mb-2">Our Engineering Spectrum</div>
-        <h2 class="section-title">Products &amp; Industrial Services</h2>
+      <div class="text-center section-header mb-4">
+        <div class="badge-pill-custom mb-2">Our Product Showcase</div>
+        <h2 class="section-title mb-1">Industrial Control Panels &amp; Electrical Solutions</h2>
+        <div class="catalog-section-divider" aria-hidden="true">
+          <span class="line-1"></span>
+          <span class="line-2"></span>
+          <span class="line-3"></span>
+        </div>
         <p class="section-subtitle mx-auto">
-          From custom panel board fabrication to high-voltage breaker overhauls and complete site electrification, explore our comprehensive solutions.
+          Click any panel below to view technical specifications, real factory photographs, or request an instant WhatsApp quote.
         </p>
       </div>
 
-      <div class="row g-4">
-        <!-- 1. LT Panels -->
-        <div class="col-lg-3 col-md-6">
-          <div class="product-card">
-            <div class="card-thumb-wrapper">
-              <img src="assets/images/lt_panel.svg" alt="LT Panels" loading="lazy">
-              <span class="card-badge">Low Tension</span>
-            </div>
-            <div class="card-body">
-              <h3 class="card-title"><a href="products/lt-panels.html">LT Panels</a></h3>
-              <p class="card-text">PCC, MCC, APFC capacitor panels, synchronizing panels, and distribution boards designed up to 6300A.</p>
-              <ul class="card-features">
-                <li><i class="bi bi-check2"></i> Tested up to 6300A / 415V</li>
-                <li><i class="bi bi-check2"></i> Form 3b / 4b Separation</li>
-                <li><i class="bi bi-check2"></i> CRCA Sheet Metal &amp; IP55</li>
-              </ul>
-              <div class="d-flex justify-content-between align-items-center mt-auto pt-2 border-top">
-                <a href="products/lt-panels.html" class="btn btn-sm btn-outline-navy">Details &rarr;</a>
-                <button type="button" class="btn btn-sm btn-whatsapp text-white" data-whatsapp-product="LT Panels">
-                  <i class="bi bi-whatsapp"></i>
-                </button>
+      <!-- 4x4 Catalog Grid (Reference Showcase UI) -->
+      <div class="row g-3 g-md-4">
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="catalog-card" role="button" tabindex="0"
+               data-title="Power Distribution Board (PDB)"
+               data-category="Low Tension Distribution"
+               data-img="assets/images/products/pdb-panel.jpg"
+               data-desc="Heavy-duty floor-mounted Power Distribution Boards engineered for safe, compartmentalized three-phase industrial power routing."
+               data-specs="Rated up to 4000A / 415V|Form 3b / 4b Compartmentalized|ETP Copper &amp; Aluminum Busbars|CRCA 2mm Powder-Coated IP54"
+               data-link="products/lt-panels.html">
+            <div class="catalog-card-stage">
+              <img src="assets/images/products/pdb-panel.jpg" alt="Power Distribution Board (PDB)">
+              <span class="catalog-hover-hint"><i class="bi bi-zoom-in me-1"></i>View</span>
+              <div class="catalog-swoosh" aria-hidden="true">
+                <svg viewBox="0 0 220 140" preserveAspectRatio="none">
+                  <path d="M220,0 C192,66 116,120 0,140 L220,140 Z" fill="#0f2239"/>
+                  <path d="M220,10 C190,74 122,122 14,140 L30,140 C134,120 196,74 220,20 Z" fill="#b92754"/>
+                </svg>
+                <div class="catalog-swoosh-brand">
+                  <span class="catalog-swoosh-icon-wrap">
+                    <img src="assets/logo/logo-icon.png" alt="" width="22" height="22">
+                  </span>
+                  <span class="catalog-swoosh-domain">a2epowersystem.com</span>
+                </div>
               </div>
+            </div>
+            <div class="catalog-card-footer">
+              <h3 class="catalog-card-title">Power Distribution Board (PDB)</h3>
             </div>
           </div>
         </div>
 
-        <!-- 2. HT Panels -->
-        <div class="col-lg-3 col-md-6">
-          <div class="product-card">
-            <div class="card-thumb-wrapper">
-              <img src="assets/images/ht_panel.svg" alt="HT Panels" loading="lazy">
-              <span class="card-badge">High Tension</span>
-            </div>
-            <div class="card-body">
-              <h3 class="card-title"><a href="products/ht-panels.html">HT Panels</a></h3>
-              <p class="card-text">11kV and 33kV Indoor/Outdoor HT Switchgear panels, Vacuum Circuit Breaker (VCB) cubicles, and RMUs.</p>
-              <ul class="card-features">
-                <li><i class="bi bi-check2"></i> Rated 11kV &bull; 22kV &bull; 33kV</li>
-                <li><i class="bi bi-check2"></i> Breaking up to 26.3kA / 31.5kA</li>
-                <li><i class="bi bi-check2"></i> Numerical Relay Protection</li>
-              </ul>
-              <div class="d-flex justify-content-between align-items-center mt-auto pt-2 border-top">
-                <a href="products/ht-panels.html" class="btn btn-sm btn-outline-navy">Details &rarr;</a>
-                <button type="button" class="btn btn-sm btn-whatsapp text-white" data-whatsapp-product="HT Panels">
-                  <i class="bi bi-whatsapp"></i>
-                </button>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="catalog-card" role="button" tabindex="0"
+               data-title="Power Distribution with APFC"
+               data-category="Distribution &amp; PF Compensation"
+               data-img="assets/images/products/pdb-apfc-panel.jpg"
+               data-desc="Integrated Power Distribution Board combined with Automatic Power Factor Correction stages to improve plant power efficiency."
+               data-specs="Integrated Microprocessor APFC Relay|Detuned Harmonic Reactors|Heavy-Duty Copper Busbar Risers|Modular Feeder Sections"
+               data-link="products/lt-panels.html">
+            <div class="catalog-card-stage">
+              <img src="assets/images/products/pdb-apfc-panel.jpg" alt="Power Distribution with APFC">
+              <span class="catalog-hover-hint"><i class="bi bi-zoom-in me-1"></i>View</span>
+              <div class="catalog-swoosh" aria-hidden="true">
+                <svg viewBox="0 0 220 140" preserveAspectRatio="none">
+                  <path d="M220,0 C192,66 116,120 0,140 L220,140 Z" fill="#0f2239"/>
+                  <path d="M220,10 C190,74 122,122 14,140 L30,140 C134,120 196,74 220,20 Z" fill="#b92754"/>
+                </svg>
+                <div class="catalog-swoosh-brand">
+                  <span class="catalog-swoosh-icon-wrap">
+                    <img src="assets/logo/logo-icon.png" alt="" width="22" height="22">
+                  </span>
+                  <span class="catalog-swoosh-domain">a2epowersystem.com</span>
+                </div>
               </div>
+            </div>
+            <div class="catalog-card-footer">
+              <h3 class="catalog-card-title">Power Distribution with APFC</h3>
             </div>
           </div>
         </div>
 
-        <!-- 3. Breakers -->
-        <div class="col-lg-3 col-md-6">
-          <div class="product-card">
-            <div class="card-thumb-wrapper">
-              <img src="assets/images/breakers_service_1.jpg" alt="VCB & ACB Breakers" loading="lazy">
-              <span class="card-badge">Breaker Service</span>
-            </div>
-            <div class="card-body">
-              <h3 class="card-title"><a href="products/breakers.html">VCB &amp; ACB Breakers</a></h3>
-              <p class="card-text">Specialized supply, servicing, retrofitting, contact resistance tests, and secondary injection testing for all breakers.</p>
-              <ul class="card-features">
-                <li><i class="bi bi-check2"></i> Schneider, ABB, L&amp;T, Siemens</li>
-                <li><i class="bi bi-check2"></i> Timing &amp; CRM Contact Tests</li>
-                <li><i class="bi bi-check2"></i> Retrofit Kits &amp; Overhauls</li>
-              </ul>
-              <div class="d-flex justify-content-between align-items-center mt-auto pt-2 border-top">
-                <a href="products/breakers.html" class="btn btn-sm btn-outline-navy">Details &rarr;</a>
-                <button type="button" class="btn btn-sm btn-whatsapp text-white" data-whatsapp-product="VCB & ACB Breakers">
-                  <i class="bi bi-whatsapp"></i>
-                </button>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="catalog-card" role="button" tabindex="0"
+               data-title="Power Control Centre (PCC)"
+               data-category="Main Switchboard Assembly"
+               data-img="assets/images/products/pcc-panel.jpg"
+               data-desc="Centralized main switchboard panels housing Air Circuit Breaker (ACB) incomers, bus couplers, and high-capacity outgoing feeders."
+               data-specs="Up to 6300A Continuous Rating|65kA Short-Time Withstand (1s)|Draw-out &amp; Fixed ACB Incomers|IS 8623 &amp; IEC 61439 Compliant"
+               data-link="products/lt-panels.html">
+            <div class="catalog-card-stage">
+              <img src="assets/images/products/pcc-panel.jpg" alt="Power Control Centre (PCC)">
+              <span class="catalog-hover-hint"><i class="bi bi-zoom-in me-1"></i>View</span>
+              <div class="catalog-swoosh" aria-hidden="true">
+                <svg viewBox="0 0 220 140" preserveAspectRatio="none">
+                  <path d="M220,0 C192,66 116,120 0,140 L220,140 Z" fill="#0f2239"/>
+                  <path d="M220,10 C190,74 122,122 14,140 L30,140 C134,120 196,74 220,20 Z" fill="#b92754"/>
+                </svg>
+                <div class="catalog-swoosh-brand">
+                  <span class="catalog-swoosh-icon-wrap">
+                    <img src="assets/logo/logo-icon.png" alt="" width="22" height="22">
+                  </span>
+                  <span class="catalog-swoosh-domain">a2epowersystem.com</span>
+                </div>
               </div>
+            </div>
+            <div class="catalog-card-footer">
+              <h3 class="catalog-card-title">Power Control Centre (PCC)</h3>
             </div>
           </div>
         </div>
 
-        <!-- 4. Refurbishment -->
-        <div class="col-lg-3 col-md-6">
-          <div class="product-card">
-            <div class="card-thumb-wrapper">
-              <img src="assets/images/panel_refurbish_1.jpg" alt="LT & HT Refurbishment" loading="lazy">
-              <span class="card-badge">Restoration</span>
-            </div>
-            <div class="card-body">
-              <h3 class="card-title"><a href="products/refurbishment.html">LT &amp; HT Refurbishment</a></h3>
-              <p class="card-text">Complete restoration of weathered panels, busbar replacements, rewiring, modern breaker retrofits, and testing.</p>
-              <ul class="card-features">
-                <li><i class="bi bi-check2"></i> Busbar Extension &amp; Sleeving</li>
-                <li><i class="bi bi-check2"></i> On-Site Life Extension</li>
-                <li><i class="bi bi-check2"></i> Minimized Plant Downtime</li>
-              </ul>
-              <div class="d-flex justify-content-between align-items-center mt-auto pt-2 border-top">
-                <a href="products/refurbishment.html" class="btn btn-sm btn-outline-navy">Details &rarr;</a>
-                <button type="button" class="btn btn-sm btn-whatsapp text-white" data-whatsapp-product="Panel Refurbishment">
-                  <i class="bi bi-whatsapp"></i>
-                </button>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="catalog-card" role="button" tabindex="0"
+               data-title="Motor Control Centre (MCC)"
+               data-category="Motor Control &amp; Starters"
+               data-img="assets/images/products/mcc-panel.jpg"
+               data-desc="Multi-tier Motor Control Centres supporting DOL, Star-Delta, Soft Starters, and VFD feeders for continuous plant operations."
+               data-specs="DOL / Star-Delta / VFD Starters|Overload &amp; Single-Phase Prevention|Separate Vertical Cable Alleys|Front &amp; Rear Access Designs"
+               data-link="products/lt-panels.html">
+            <div class="catalog-card-stage">
+              <img src="assets/images/products/mcc-panel.jpg" alt="Motor Control Centre (MCC)">
+              <span class="catalog-hover-hint"><i class="bi bi-zoom-in me-1"></i>View</span>
+              <div class="catalog-swoosh" aria-hidden="true">
+                <svg viewBox="0 0 220 140" preserveAspectRatio="none">
+                  <path d="M220,0 C192,66 116,120 0,140 L220,140 Z" fill="#0f2239"/>
+                  <path d="M220,10 C190,74 122,122 14,140 L30,140 C134,120 196,74 220,20 Z" fill="#b92754"/>
+                </svg>
+                <div class="catalog-swoosh-brand">
+                  <span class="catalog-swoosh-icon-wrap">
+                    <img src="assets/logo/logo-icon.png" alt="" width="22" height="22">
+                  </span>
+                  <span class="catalog-swoosh-domain">a2epowersystem.com</span>
+                </div>
               </div>
+            </div>
+            <div class="catalog-card-footer">
+              <h3 class="catalog-card-title">Motor Control Centre (MCC)</h3>
             </div>
           </div>
         </div>
 
-        <!-- 5. Solar -->
-        <div class="col-lg-3 col-md-6">
-          <div class="product-card">
-            <div class="card-thumb-wrapper">
-              <img src="assets/images/solar.svg" alt="Solar Panels & Supports" loading="lazy">
-              <span class="card-badge">Clean Energy</span>
-            </div>
-            <div class="card-body">
-              <h3 class="card-title"><a href="products/solar.html">Solar Panels &amp; Supports</a></h3>
-              <p class="card-text">Heavy-duty Hot-Dip Galvanized (HDG) solar structures, ground mounts, rooftop sheds, combiner boxes, and cabling.</p>
-              <ul class="card-features">
-                <li><i class="bi bi-check2"></i> Wind Resistance up to 170km/h</li>
-                <li><i class="bi bi-check2"></i> Hot-Dip Galvanized Coating</li>
-                <li><i class="bi bi-check2"></i> Rooftop &amp; Ground Arrays</li>
-              </ul>
-              <div class="d-flex justify-content-between align-items-center mt-auto pt-2 border-top">
-                <a href="products/solar.html" class="btn btn-sm btn-outline-navy">Details &rarr;</a>
-                <button type="button" class="btn btn-sm btn-whatsapp text-white" data-whatsapp-product="Solar Panels & Supports">
-                  <i class="bi bi-whatsapp"></i>
-                </button>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="catalog-card" role="button" tabindex="0"
+               data-title="High Tension Panel (HT Panel)"
+               data-category="11kV / 22kV / 33kV Switchgear"
+               data-img="assets/images/products/ht-panel.jpg"
+               data-desc="Indoor &amp; outdoor High Tension VCB switchgear cubicles with numerical protection relays, CT/PT metering, and safety interlocks."
+               data-specs="11kV / 22kV / 33kV Rated Voltage|26.3kA / 31.5kA Breaking Capacity|Draw-out VCB Truck Mechanism|Microprocessor Numerical Relays"
+               data-link="products/ht-panels.html">
+            <div class="catalog-card-stage">
+              <img src="assets/images/products/ht-panel.jpg" alt="High Tension Panel (HT Panel)">
+              <span class="catalog-hover-hint"><i class="bi bi-zoom-in me-1"></i>View</span>
+              <div class="catalog-swoosh" aria-hidden="true">
+                <svg viewBox="0 0 220 140" preserveAspectRatio="none">
+                  <path d="M220,0 C192,66 116,120 0,140 L220,140 Z" fill="#0f2239"/>
+                  <path d="M220,10 C190,74 122,122 14,140 L30,140 C134,120 196,74 220,20 Z" fill="#b92754"/>
+                </svg>
+                <div class="catalog-swoosh-brand">
+                  <span class="catalog-swoosh-icon-wrap">
+                    <img src="assets/logo/logo-icon.png" alt="" width="22" height="22">
+                  </span>
+                  <span class="catalog-swoosh-domain">a2epowersystem.com</span>
+                </div>
               </div>
+            </div>
+            <div class="catalog-card-footer">
+              <h3 class="catalog-card-title">High Tension Panel (HT Panel)</h3>
             </div>
           </div>
         </div>
 
-        <!-- 6. Cable Trays -->
-        <div class="col-lg-3 col-md-6">
-          <div class="product-card">
-            <div class="card-thumb-wrapper">
-              <img src="assets/images/cable_trays.svg" alt="Cable Trays" loading="lazy">
-              <span class="card-badge">Cable Management</span>
-            </div>
-            <div class="card-body">
-              <h3 class="card-title"><a href="products/cable-trays.html">Cable Trays</a></h3>
-              <p class="card-text">Perforated &amp; ladder type cable trays, raceways, trunking, covers, couplers, and heavy-duty structural support channels.</p>
-              <ul class="card-features">
-                <li><i class="bi bi-check2"></i> GI, HDG &amp; Powder Coated</li>
-                <li><i class="bi bi-check2"></i> High Load Bearing Capacity</li>
-                <li><i class="bi bi-check2"></i> Widths 50mm to 1000mm</li>
-              </ul>
-              <div class="d-flex justify-content-between align-items-center mt-auto pt-2 border-top">
-                <a href="products/cable-trays.html" class="btn btn-sm btn-outline-navy">Details &rarr;</a>
-                <button type="button" class="btn btn-sm btn-whatsapp text-white" data-whatsapp-product="Cable Trays">
-                  <i class="bi bi-whatsapp"></i>
-                </button>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="catalog-card" role="button" tabindex="0"
+               data-title="Low Tension Panel (LT Panel)"
+               data-category="LT Switchboard Lineup"
+               data-img="assets/images/products/lt-panel.jpg"
+               data-desc="Custom multi-bay Low Tension switchboards engineered for factories, processing lines, commercial hubs, and substations."
+               data-specs="415V 3-Phase 4-Wire 50Hz|7-Tank Pretreated Powder Finish|IP42 / IP54 / IP55 Protection|100% HV &amp; Megger Factory Tested"
+               data-link="products/lt-panels.html">
+            <div class="catalog-card-stage is-wide">
+              <img src="assets/images/products/lt-panel.jpg" alt="Low Tension Panel (LT Panel)">
+              <span class="catalog-hover-hint"><i class="bi bi-zoom-in me-1"></i>View</span>
+              <div class="catalog-swoosh" aria-hidden="true">
+                <svg viewBox="0 0 220 140" preserveAspectRatio="none">
+                  <path d="M220,0 C192,66 116,120 0,140 L220,140 Z" fill="#0f2239"/>
+                  <path d="M220,10 C190,74 122,122 14,140 L30,140 C134,120 196,74 220,20 Z" fill="#b92754"/>
+                </svg>
+                <div class="catalog-swoosh-brand">
+                  <span class="catalog-swoosh-icon-wrap">
+                    <img src="assets/logo/logo-icon.png" alt="" width="22" height="22">
+                  </span>
+                  <span class="catalog-swoosh-domain">a2epowersystem.com</span>
+                </div>
               </div>
+            </div>
+            <div class="catalog-card-footer">
+              <h3 class="catalog-card-title">Low Tension Panel (LT Panel)</h3>
             </div>
           </div>
         </div>
 
-        <!-- 7. Electrical Services -->
-        <div class="col-lg-3 col-md-6">
-          <div class="product-card">
-            <div class="card-thumb-wrapper">
-              <img src="assets/images/site_work_1.jpg" alt="Site Work & Electrician Work" loading="lazy">
-              <span class="card-badge">Site Services</span>
-            </div>
-            <div class="card-body">
-              <h3 class="card-title"><a href="products/electrical-services.html">Site Work &amp; Electricians</a></h3>
-              <p class="card-text">Turnkey industrial electrification, heavy power cabling, HT/LT cable termination, earthing, lighting, and commissioning.</p>
-              <ul class="card-features">
-                <li><i class="bi bi-check2"></i> Cable Jointing &amp; Termination</li>
-                <li><i class="bi bi-check2"></i> Chemical Earthing Systems</li>
-                <li><i class="bi bi-check2"></i> CEIG / CEA Inspection Support</li>
-              </ul>
-              <div class="d-flex justify-content-between align-items-center mt-auto pt-2 border-top">
-                <a href="products/electrical-services.html" class="btn btn-sm btn-outline-navy">Details &rarr;</a>
-                <button type="button" class="btn btn-sm btn-whatsapp text-white" data-whatsapp-product="Site Work & Electrician Work">
-                  <i class="bi bi-whatsapp"></i>
-                </button>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="catalog-card" role="button" tabindex="0"
+               data-title="Automatic Power Factor (APFC)"
+               data-category="Power Quality Optimization"
+               data-img="assets/images/products/apfc-panel.jpg"
+               data-desc="Intelligent capacitor bank switching panels designed to maintain near-unity power factor (0.99 lag) and avoid utility penalties."
+               data-specs="50 kVAR to 1500+ kVAR Banks|Contactor &amp; Thyristor Switching|Digital Power Factor Controllers|Detuned Reactors for Harmonics"
+               data-link="products/lt-panels.html">
+            <div class="catalog-card-stage">
+              <img src="assets/images/products/apfc-panel.jpg" alt="Automatic Power Factor (APFC)">
+              <span class="catalog-hover-hint"><i class="bi bi-zoom-in me-1"></i>View</span>
+              <div class="catalog-swoosh" aria-hidden="true">
+                <svg viewBox="0 0 220 140" preserveAspectRatio="none">
+                  <path d="M220,0 C192,66 116,120 0,140 L220,140 Z" fill="#0f2239"/>
+                  <path d="M220,10 C190,74 122,122 14,140 L30,140 C134,120 196,74 220,20 Z" fill="#b92754"/>
+                </svg>
+                <div class="catalog-swoosh-brand">
+                  <span class="catalog-swoosh-icon-wrap">
+                    <img src="assets/logo/logo-icon.png" alt="" width="22" height="22">
+                  </span>
+                  <span class="catalog-swoosh-domain">a2epowersystem.com</span>
+                </div>
               </div>
+            </div>
+            <div class="catalog-card-footer">
+              <h3 class="catalog-card-title">Automatic Power Factor (APFC)</h3>
             </div>
           </div>
         </div>
 
-        <!-- 8. UPS & Battery -->
-        <div class="col-lg-3 col-md-6">
-          <div class="product-card">
-            <div class="card-thumb-wrapper">
-              <img src="assets/images/ups_battery.svg" alt="Three Phase UPS & Battery" loading="lazy">
-              <span class="card-badge">Backup Power</span>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="catalog-card" role="button" tabindex="0"
+               data-title="Auto Main Failure Panel (AMF)"
+               data-category="DG Synchronization &amp; Backup"
+               data-img="assets/images/products/amf-panel.jpg"
+               data-desc="Automated mains-to-generator changeover panels ensuring seamless DG startup, load transfer, and synchronization during outages."
+               data-specs="Auto Mains Sensing &amp; DG Start|Mechanical &amp; Electrical Interlocks|Digital AMF Controller Display|Manual Override &amp; Safety Alarms"
+               data-link="products/lt-panels.html">
+            <div class="catalog-card-stage">
+              <img src="assets/images/products/amf-panel.jpg" alt="Auto Main Failure Panel (AMF)">
+              <span class="catalog-hover-hint"><i class="bi bi-zoom-in me-1"></i>View</span>
+              <div class="catalog-swoosh" aria-hidden="true">
+                <svg viewBox="0 0 220 140" preserveAspectRatio="none">
+                  <path d="M220,0 C192,66 116,120 0,140 L220,140 Z" fill="#0f2239"/>
+                  <path d="M220,10 C190,74 122,122 14,140 L30,140 C134,120 196,74 220,20 Z" fill="#b92754"/>
+                </svg>
+                <div class="catalog-swoosh-brand">
+                  <span class="catalog-swoosh-icon-wrap">
+                    <img src="assets/logo/logo-icon.png" alt="" width="22" height="22">
+                  </span>
+                  <span class="catalog-swoosh-domain">a2epowersystem.com</span>
+                </div>
+              </div>
             </div>
-            <div class="card-body">
-              <h3 class="card-title"><a href="products/ups.html">Three Phase UPS &amp; Battery</a></h3>
-              <p class="card-text">3-Phase Online Industrial UPS systems (10kVA to 500kVA+), SMF/Tubular battery banks, and DC emergency backup power.</p>
-              <ul class="card-features">
-                <li><i class="bi bi-check2"></i> Industrial Online Double Conversion</li>
-                <li><i class="bi bi-check2"></i> SMF &amp; VRLA Battery Banks</li>
-                <li><i class="bi bi-check2"></i> 24*7 Maintenance &amp; AMC</li>
-              </ul>
-              <div class="d-flex justify-content-between align-items-center mt-auto pt-2 border-top">
-                <a href="products/ups.html" class="btn btn-sm btn-outline-navy">Details &rarr;</a>
-                <button type="button" class="btn btn-sm btn-whatsapp text-white" data-whatsapp-product="Three Phase UPS & Battery">
-                  <i class="bi bi-whatsapp"></i>
-                </button>
+            <div class="catalog-card-footer">
+              <h3 class="catalog-card-title">Auto Main Failure Panel (AMF)</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="catalog-card" role="button" tabindex="0"
+               data-title="Sub Distribution Panel"
+               data-category="Modular Distribution"
+               data-img="assets/images/products/sub-distribution-panel.jpg"
+               data-desc="Compact compartmentalized Sub-Distribution Boards (SDB) for floor-wise, zone-wise, and utility feeder management."
+               data-specs="MCCB / MCB Outgoing Feeders|Dedicated Neutral &amp; Earth Bars|Door-Mounted Digital Metering|Compact Wall &amp; Floor Mounting"
+               data-link="products/lt-panels.html">
+            <div class="catalog-card-stage">
+              <img src="assets/images/products/sub-distribution-panel.jpg" alt="Sub Distribution Panel">
+              <span class="catalog-hover-hint"><i class="bi bi-zoom-in me-1"></i>View</span>
+              <div class="catalog-swoosh" aria-hidden="true">
+                <svg viewBox="0 0 220 140" preserveAspectRatio="none">
+                  <path d="M220,0 C192,66 116,120 0,140 L220,140 Z" fill="#0f2239"/>
+                  <path d="M220,10 C190,74 122,122 14,140 L30,140 C134,120 196,74 220,20 Z" fill="#b92754"/>
+                </svg>
+                <div class="catalog-swoosh-brand">
+                  <span class="catalog-swoosh-icon-wrap">
+                    <img src="assets/logo/logo-icon.png" alt="" width="22" height="22">
+                  </span>
+                  <span class="catalog-swoosh-domain">a2epowersystem.com</span>
+                </div>
+              </div>
+            </div>
+            <div class="catalog-card-footer">
+              <h3 class="catalog-card-title">Sub Distribution Panel</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="catalog-card" role="button" tabindex="0"
+               data-title="AC Drive Panel (VFD)"
+               data-category="Variable Frequency Drives"
+               data-img="assets/images/products/ac-drive-panel.jpg"
+               data-desc="Thermal-managed Variable Frequency Drive (VFD) control panels with HMI operator interfaces, cooling louvers, and bypass circuits."
+               data-specs="Forced-Air Exhaust Cooling Fans|Line &amp; Load Harmonics Chokes|Panel-Front Keypad &amp; Bypass|Energy Saving Motor Speed Control"
+               data-link="products/lt-panels.html">
+            <div class="catalog-card-stage">
+              <img src="assets/images/products/ac-drive-panel.jpg" alt="AC Drive Panel (VFD)">
+              <span class="catalog-hover-hint"><i class="bi bi-zoom-in me-1"></i>View</span>
+              <div class="catalog-swoosh" aria-hidden="true">
+                <svg viewBox="0 0 220 140" preserveAspectRatio="none">
+                  <path d="M220,0 C192,66 116,120 0,140 L220,140 Z" fill="#0f2239"/>
+                  <path d="M220,10 C190,74 122,122 14,140 L30,140 C134,120 196,74 220,20 Z" fill="#b92754"/>
+                </svg>
+                <div class="catalog-swoosh-brand">
+                  <span class="catalog-swoosh-icon-wrap">
+                    <img src="assets/logo/logo-icon.png" alt="" width="22" height="22">
+                  </span>
+                  <span class="catalog-swoosh-domain">a2epowersystem.com</span>
+                </div>
+              </div>
+            </div>
+            <div class="catalog-card-footer">
+              <h3 class="catalog-card-title">AC Drive Panel (VFD)</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="catalog-card" role="button" tabindex="0"
+               data-title="Feeder Pillar Panel (Outdoor)"
+               data-category="Weatherproof Outdoor Panels"
+               data-img="assets/images/products/feeder-pillar-panel.jpg"
+               data-desc="Heavy-duty IP55/IP65 weatherproof outdoor feeder pillars with sloped canopies and pedestal stands for campuses and industrial yards."
+               data-specs="IP55 / IP65 Weatherproof Enclosure|Sloped Rain-Shed Canopy Design|Double-Door Gasket Sealing|Padlockable &amp; Anti-Corrosive Finish"
+               data-link="products/lt-panels.html">
+            <div class="catalog-card-stage is-wide">
+              <img src="assets/images/products/feeder-pillar-panel.jpg" alt="Feeder Pillar Panel (Outdoor)">
+              <span class="catalog-hover-hint"><i class="bi bi-zoom-in me-1"></i>View</span>
+              <div class="catalog-swoosh" aria-hidden="true">
+                <svg viewBox="0 0 220 140" preserveAspectRatio="none">
+                  <path d="M220,0 C192,66 116,120 0,140 L220,140 Z" fill="#0f2239"/>
+                  <path d="M220,10 C190,74 122,122 14,140 L30,140 C134,120 196,74 220,20 Z" fill="#b92754"/>
+                </svg>
+                <div class="catalog-swoosh-brand">
+                  <span class="catalog-swoosh-icon-wrap">
+                    <img src="assets/logo/logo-icon.png" alt="" width="22" height="22">
+                  </span>
+                  <span class="catalog-swoosh-domain">a2epowersystem.com</span>
+                </div>
+              </div>
+            </div>
+            <div class="catalog-card-footer">
+              <h3 class="catalog-card-title">Feeder Pillar Panel (Outdoor)</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="catalog-card" role="button" tabindex="0"
+               data-title="Fire Panel / Fire Alarm Panel"
+               data-category="Fire Safety Pumping &amp; Control"
+               data-img="assets/images/products/fire-panel.jpg"
+               data-desc="Dedicated signal-red Fire Pump &amp; Hydrant Control Panels for jockey, main electric, and diesel fire-fighting pump automation."
+               data-specs="Signal Red Powder-Coated Body|Jockey, Hydrant &amp; Sprinkler Logic|Auto / Manual Dual Operation|High-Reliability Contactor Gear"
+               data-link="products/lt-panels.html">
+            <div class="catalog-card-stage is-wide">
+              <img src="assets/images/products/fire-panel.jpg" alt="Fire Panel / Fire Alarm Panel">
+              <span class="catalog-hover-hint"><i class="bi bi-zoom-in me-1"></i>View</span>
+              <div class="catalog-swoosh" aria-hidden="true">
+                <svg viewBox="0 0 220 140" preserveAspectRatio="none">
+                  <path d="M220,0 C192,66 116,120 0,140 L220,140 Z" fill="#0f2239"/>
+                  <path d="M220,10 C190,74 122,122 14,140 L30,140 C134,120 196,74 220,20 Z" fill="#b92754"/>
+                </svg>
+                <div class="catalog-swoosh-brand">
+                  <span class="catalog-swoosh-icon-wrap">
+                    <img src="assets/logo/logo-icon.png" alt="" width="22" height="22">
+                  </span>
+                  <span class="catalog-swoosh-domain">a2epowersystem.com</span>
+                </div>
+              </div>
+            </div>
+            <div class="catalog-card-footer">
+              <h3 class="catalog-card-title">Fire Panel / Fire Alarm Panel</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="catalog-card" role="button" tabindex="0"
+               data-title="PCC Extension Panel"
+               data-category="Switchboard Expansion"
+               data-img="assets/images/products/pcc-extension-panel.jpg"
+               data-desc="Modular PCC &amp; breaker extension cubicles matched to existing busbar elevations and enclosures for plant capacity expansions."
+               data-specs="Matched Busbar Alignment|ACB / MCCB Feeder Retrofits|Minimal Shutdown Integration|Full Insulation &amp; CRM Testing"
+               data-link="products/breakers.html">
+            <div class="catalog-card-stage">
+              <img src="assets/images/products/pcc-extension-panel.jpg" alt="PCC Extension Panel">
+              <span class="catalog-hover-hint"><i class="bi bi-zoom-in me-1"></i>View</span>
+              <div class="catalog-swoosh" aria-hidden="true">
+                <svg viewBox="0 0 220 140" preserveAspectRatio="none">
+                  <path d="M220,0 C192,66 116,120 0,140 L220,140 Z" fill="#0f2239"/>
+                  <path d="M220,10 C190,74 122,122 14,140 L30,140 C134,120 196,74 220,20 Z" fill="#b92754"/>
+                </svg>
+                <div class="catalog-swoosh-brand">
+                  <span class="catalog-swoosh-icon-wrap">
+                    <img src="assets/logo/logo-icon.png" alt="" width="22" height="22">
+                  </span>
+                  <span class="catalog-swoosh-domain">a2epowersystem.com</span>
+                </div>
+              </div>
+            </div>
+            <div class="catalog-card-footer">
+              <h3 class="catalog-card-title">PCC Extension Panel</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="catalog-card" role="button" tabindex="0"
+               data-title="PLC &amp; HMI Automation Panel"
+               data-category="Industrial Process Automation"
+               data-img="assets/images/products/plc-panel.jpg"
+               data-desc="Precision-wired PLC, SCADA, and multi-touch HMI automation cabinets for automated production lines and process monitoring."
+               data-specs="Siemens / Allen-Bradley / Schneider|Touchscreen HMI &amp; SCADA Ready|Color-Coded Ferruled Wiring|DIN-Rail Relays &amp; SMPS Isolation"
+               data-link="products/electrical-services.html">
+            <div class="catalog-card-stage">
+              <img src="assets/images/products/plc-panel.jpg" alt="PLC &amp; HMI Automation Panel">
+              <span class="catalog-hover-hint"><i class="bi bi-zoom-in me-1"></i>View</span>
+              <div class="catalog-swoosh" aria-hidden="true">
+                <svg viewBox="0 0 220 140" preserveAspectRatio="none">
+                  <path d="M220,0 C192,66 116,120 0,140 L220,140 Z" fill="#0f2239"/>
+                  <path d="M220,10 C190,74 122,122 14,140 L30,140 C134,120 196,74 220,20 Z" fill="#b92754"/>
+                </svg>
+                <div class="catalog-swoosh-brand">
+                  <span class="catalog-swoosh-icon-wrap">
+                    <img src="assets/logo/logo-icon.png" alt="" width="22" height="22">
+                  </span>
+                  <span class="catalog-swoosh-domain">a2epowersystem.com</span>
+                </div>
+              </div>
+            </div>
+            <div class="catalog-card-footer">
+              <h3 class="catalog-card-title">PLC &amp; HMI Automation Panel</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="catalog-card" role="button" tabindex="0"
+               data-title="Busbar &amp; Breaker Assembly"
+               data-category="Busbar Systems &amp; Switchgear"
+               data-img="assets/images/products/busbar-panel.jpg"
+               data-desc="High-conductivity electrolytic copper busbar chambers, DMC/SMC insulators, and compact DIN/MCCB distribution assemblies."
+               data-specs="ETP Copper &amp; Aluminum Busbars|Color-Coded Heat Shrink Sleeves|High Short-Circuit Bracing|Torque-Marked Fastener Joints"
+               data-link="products/breakers.html">
+            <div class="catalog-card-stage">
+              <img src="assets/images/products/busbar-panel.jpg" alt="Busbar &amp; Breaker Assembly">
+              <span class="catalog-hover-hint"><i class="bi bi-zoom-in me-1"></i>View</span>
+              <div class="catalog-swoosh" aria-hidden="true">
+                <svg viewBox="0 0 220 140" preserveAspectRatio="none">
+                  <path d="M220,0 C192,66 116,120 0,140 L220,140 Z" fill="#0f2239"/>
+                  <path d="M220,10 C190,74 122,122 14,140 L30,140 C134,120 196,74 220,20 Z" fill="#b92754"/>
+                </svg>
+                <div class="catalog-swoosh-brand">
+                  <span class="catalog-swoosh-icon-wrap">
+                    <img src="assets/logo/logo-icon.png" alt="" width="22" height="22">
+                  </span>
+                  <span class="catalog-swoosh-domain">a2epowersystem.com</span>
+                </div>
+              </div>
+            </div>
+            <div class="catalog-card-footer">
+              <h3 class="catalog-card-title">Busbar &amp; Breaker Assembly</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="catalog-card" role="button" tabindex="0"
+               data-title="Control Desk / Control Boards"
+               data-category="Operator Consoles &amp; Instrumentation"
+               data-img="assets/images/products/control-desk.jpg"
+               data-desc="Ergonomic control room consoles, mimic boards, and substation instrumentation desks for centralized equipment supervision."
+               data-specs="Ergonomic Sloped Operator Deck|Push Buttons, Selector &amp; HMIs|Pre-Wired Terminal Blocks|Custom Plant Mimic Diagrams"
+               data-link="products/electrical-services.html">
+            <div class="catalog-card-stage is-wide">
+              <img src="assets/images/products/control-desk.jpg" alt="Control Desk / Control Boards">
+              <span class="catalog-hover-hint"><i class="bi bi-zoom-in me-1"></i>View</span>
+              <div class="catalog-swoosh" aria-hidden="true">
+                <svg viewBox="0 0 220 140" preserveAspectRatio="none">
+                  <path d="M220,0 C192,66 116,120 0,140 L220,140 Z" fill="#0f2239"/>
+                  <path d="M220,10 C190,74 122,122 14,140 L30,140 C134,120 196,74 220,20 Z" fill="#b92754"/>
+                </svg>
+                <div class="catalog-swoosh-brand">
+                  <span class="catalog-swoosh-icon-wrap">
+                    <img src="assets/logo/logo-icon.png" alt="" width="22" height="22">
+                  </span>
+                  <span class="catalog-swoosh-domain">a2epowersystem.com</span>
+                </div>
+              </div>
+            </div>
+            <div class="catalog-card-footer">
+              <h3 class="catalog-card-title">Control Desk / Control Boards</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Specialized Switchgear & Infrastructure Services Row -->
+      <div class="mt-5 pt-4 border-top">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center mb-3">
+          <div>
+            <h4 class="text-navy fw-bold mb-1">Allied Switchgear Services &amp; Infrastructure Solutions</h4>
+            <p class="text-muted small mb-0">Complete breaker overhauls, panel retrofits, cable management, solar supports, and turnkey site execution.</p>
+          </div>
+          <a href="enquiry.html" class="btn btn-sm btn-primary-custom mt-2 mt-md-0">
+            <i class="bi bi-whatsapp"></i> Custom Panel Enquiry
+          </a>
+        </div>
+        <div class="row g-3">
+
+          <div class="col-sm-6 col-lg-4">
+            <a href="products/breakers.html" class="allied-service-tile">
+              <div class="allied-service-icon"><i class="bi bi-shield-check"></i></div>
+              <div>
+                <div class="fw-bold text-navy small">VCB &amp; ACB Breakers</div>
+                <div class="text-muted" style="font-size: 0.78rem;">Supply, servicing, CRM &amp; retrofits</div>
+              </div>
+              <i class="bi bi-arrow-right ms-auto text-primary-custom"></i>
+            </a>
+          </div>
+
+          <div class="col-sm-6 col-lg-4">
+            <a href="products/refurbishment.html" class="allied-service-tile">
+              <div class="allied-service-icon"><i class="bi bi-wrench-adjustable"></i></div>
+              <div>
+                <div class="fw-bold text-navy small">Panel Refurbishment</div>
+                <div class="text-muted" style="font-size: 0.78rem;">On-site LT &amp; HT panel restoration</div>
+              </div>
+              <i class="bi bi-arrow-right ms-auto text-primary-custom"></i>
+            </a>
+          </div>
+
+          <div class="col-sm-6 col-lg-4">
+            <a href="products/solar.html" class="allied-service-tile">
+              <div class="allied-service-icon"><i class="bi bi-sun"></i></div>
+              <div>
+                <div class="fw-bold text-navy small">Solar Supports</div>
+                <div class="text-muted" style="font-size: 0.78rem;">HDG rooftop &amp; ground structures</div>
+              </div>
+              <i class="bi bi-arrow-right ms-auto text-primary-custom"></i>
+            </a>
+          </div>
+
+          <div class="col-sm-6 col-lg-4">
+            <a href="products/cable-trays.html" class="allied-service-tile">
+              <div class="allied-service-icon"><i class="bi bi-distribute-vertical"></i></div>
+              <div>
+                <div class="fw-bold text-navy small">Cable Trays</div>
+                <div class="text-muted" style="font-size: 0.78rem;">Ladder, perforated &amp; raceways</div>
+              </div>
+              <i class="bi bi-arrow-right ms-auto text-primary-custom"></i>
+            </a>
+          </div>
+
+          <div class="col-sm-6 col-lg-4">
+            <a href="products/electrical-services.html" class="allied-service-tile">
+              <div class="allied-service-icon"><i class="bi bi-tools"></i></div>
+              <div>
+                <div class="fw-bold text-navy small">Site Work &amp; Electricians</div>
+                <div class="text-muted" style="font-size: 0.78rem;">Turnkey cabling, earthing &amp; CEIG</div>
+              </div>
+              <i class="bi bi-arrow-right ms-auto text-primary-custom"></i>
+            </a>
+          </div>
+
+          <div class="col-sm-6 col-lg-4">
+            <a href="products/ups.html" class="allied-service-tile">
+              <div class="allied-service-icon"><i class="bi bi-battery-charging"></i></div>
+              <div>
+                <div class="fw-bold text-navy small">3-Phase UPS &amp; Battery</div>
+                <div class="text-muted" style="font-size: 0.78rem;">Industrial online UPS &amp; SMF banks</div>
+              </div>
+              <i class="bi bi-arrow-right ms-auto text-primary-custom"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Quick-View Modal -->
+  <div class="modal fade" id="productQuickViewModal" tabindex="-1" aria-labelledby="qvModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content border-0 shadow-lg rounded-4 overflow-hidden">
+        <div class="modal-header bg-navy text-white border-0 py-3 px-4">
+          <div>
+            <span class="badge bg-primary-custom text-white mb-1" id="qvModalCategory">Electrical Panel</span>
+            <h5 class="modal-title fw-bold text-white mb-0" id="qvModalTitle">Product Details</h5>
+          </div>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4 bg-white">
+          <div class="row g-4 align-items-center">
+            <div class="col-md-5 text-center">
+              <div class="p-3 bg-light rounded-3 border" style="height: 260px; display: flex; align-items: center; justify-content: center;">
+                <img id="qvModalImg" src="assets/images/products/lt-panel.jpg" alt="Product Preview" class="img-fluid" style="max-height: 100%; object-fit: contain;">
+              </div>
+            </div>
+            <div class="col-md-7">
+              <p class="text-body mb-3" id="qvModalDesc"></p>
+              <h6 class="text-navy fw-bold mb-2">Key Technical Highlights:</h6>
+              <ul class="list-unstyled vstack gap-2 small text-secondary mb-4" id="qvModalSpecs"></ul>
+              <div class="d-flex flex-wrap gap-2">
+                <a id="qvModalWhatsapp" href="https://wa.me/919566380232" target="_blank" class="btn btn-whatsapp flex-grow-1">
+                  <i class="bi bi-whatsapp"></i> Enquire on WhatsApp
+                </a>
+                <a id="qvModalLink" href="products/lt-panels.html" class="btn btn-outline-navy flex-grow-1">
+                  Full Category Page &rarr;
+                </a>
               </div>
             </div>
           </div>
         </div>
       </div>
     </div>
-  </section>
+  </div>
 
   <!-- Engineering Capabilities Section -->
   <section class="py-5 bg-white">

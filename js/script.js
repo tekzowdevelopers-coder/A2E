@@ -22,6 +22,7 @@
     initBackToTop();
     initWhatsAppEnquiryForm();
     initQuickContactButtons();
+    initCatalogQuickViewModal();
     highlightActiveNavLink();
   });
 
@@ -270,6 +271,62 @@
     if (!input) return;
     input.classList.remove('is-invalid');
     input.classList.add('is-valid');
+  }
+
+  /**
+   * Product Showcase Catalog Quick-View Modal
+   */
+  function initCatalogQuickViewModal() {
+    const modalEl = document.getElementById('productQuickViewModal');
+    if (!modalEl) return;
+
+    const modalImg = modalEl.querySelector('#qvModalImg');
+    const modalTitle = modalEl.querySelector('#qvModalTitle');
+    const modalCategory = modalEl.querySelector('#qvModalCategory');
+    const modalDesc = modalEl.querySelector('#qvModalDesc');
+    const modalSpecs = modalEl.querySelector('#qvModalSpecs');
+    const modalLink = modalEl.querySelector('#qvModalLink');
+    const modalWhatsapp = modalEl.querySelector('#qvModalWhatsapp');
+
+    const openCardModal = (card) => {
+      const title = card.getAttribute('data-title') || 'Electrical Panel';
+      const category = card.getAttribute('data-category') || 'A2E Power System';
+      const img = card.getAttribute('data-img') || '';
+      const desc = card.getAttribute('data-desc') || '';
+      const specs = (card.getAttribute('data-specs') || '').split('|').filter(Boolean);
+      const link = card.getAttribute('data-link') || 'enquiry.html';
+
+      if (modalImg) {
+        modalImg.src = img;
+        modalImg.alt = title;
+      }
+      if (modalTitle) modalTitle.textContent = title;
+      if (modalCategory) modalCategory.textContent = category;
+      if (modalDesc) modalDesc.textContent = desc;
+      if (modalLink) modalLink.setAttribute('href', link);
+      if (modalWhatsapp) {
+        const msg = `Hello A2E Power System,\n\nI would like to enquire about ${title} (${category}). Please share technical specifications, pricing, and delivery details.\n\nThank you.`;
+        modalWhatsapp.setAttribute('href', `https://wa.me/${COMPANY_CONFIG.primaryWhatsApp}?text=${encodeURIComponent(msg)}`);
+      }
+      if (modalSpecs) {
+        modalSpecs.innerHTML = specs.map(s => `<li><i class="bi bi-check-circle-fill text-primary-custom me-2"></i><span>${s}</span></li>`).join('');
+      }
+
+      if (typeof bootstrap !== 'undefined' && bootstrap.Modal) {
+        const bsModal = bootstrap.Modal.getOrCreateInstance(modalEl);
+        bsModal.show();
+      }
+    };
+
+    document.querySelectorAll('.catalog-card').forEach(card => {
+      card.addEventListener('click', () => openCardModal(card));
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openCardModal(card);
+        }
+      });
+    });
   }
 
   /**
