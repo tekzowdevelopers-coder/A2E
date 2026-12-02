@@ -27,19 +27,55 @@
 </head>
 <body>
 
-  <!-- Main Navigation Header -->
-  <nav class="navbar navbar-expand-xl navbar-custom">
+  <!-- Top Corporate Brand & Contact Strip (White Header matching reference UI) -->
+  <div class="header-info-row d-none d-xl-block bg-white border-bottom">
+    <div class="container py-2">
+      <div class="d-flex justify-content-between align-items-center">
+        <a class="d-flex align-items-center text-decoration-none" href="index.html">
+          <img src="assets/logo/logo-transparent.png" alt="A2E Power System Logo" style="height: 52px; width: auto; object-fit: contain;">
+        </a>
+
+        <div class="d-flex align-items-center gap-3">
+          <div class="header-contact-pair">
+            <i class="bi bi-phone header-pair-icon"></i>
+            <div>
+              <span class="header-pair-label">Phone (24*7)</span>
+              <a href="tel:+919566380232" class="header-pair-val d-block text-nowrap">+91 95663 80232</a>
+            </div>
+          </div>
+          <div class="header-contact-pair border-start ps-3">
+            <i class="bi bi-envelope header-pair-icon"></i>
+            <div>
+              <span class="header-pair-label">Email</span>
+              <a href="mailto:a2epowersystem@outlook.com" class="header-pair-val d-block text-nowrap">a2epowersystem@outlook.com</a>
+            </div>
+          </div>
+          <div class="d-flex align-items-center gap-2 border-start ps-3">
+            <a href="https://wa.me/919566380232?text=Hello%20A2E%20Power%20System%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" class="btn btn-whatsapp btn-sm px-3 text-nowrap" title="Instant WhatsApp Chat">
+              <i class="bi bi-whatsapp"></i> WhatsApp
+            </a>
+            <a href="enquiry.html" class="btn btn-primary-custom btn-sm px-3 text-nowrap">
+              <i class="bi bi-send-fill"></i> Get Quote
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Sticky Navigation Bar -->
+  <nav class="navbar navbar-expand-xl navbar-custom navbar-mb-style">
     <div class="container">
-      <a class="navbar-brand d-flex align-items-center" href="index.html">
-        <img src="assets/logo/logo-transparent.png" alt="A2E Power System Logo" class="navbar-brand-logo" width="160" height="46">
+      <a class="navbar-brand d-flex d-xl-none align-items-center" href="index.html">
+        <img src="assets/logo/logo-transparent.png" alt="A2E Power System Logo" class="navbar-brand-logo" width="150" height="42">
       </a>
       
-      <button class="navbar-toggler border-0 shadow-none p-2" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
+      <button class="navbar-toggler border-0 shadow-none p-2 ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
         <i class="bi bi-list fs-1 text-navy"></i>
       </button>
 
       <div class="collapse navbar-collapse" id="navbarMain">
-        <ul class="navbar-nav ms-auto align-items-xl-center">
+        <ul class="navbar-nav me-auto align-items-xl-center">
           <li class="nav-item">
             <a class="nav-link active" href="index.html">Home</a>
           </li>
@@ -51,7 +87,7 @@
             <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
               Products &amp; Services
             </a>
-            <ul class="dropdown-menu dropdown-menu-end shadow">
+            <ul class="dropdown-menu shadow">
               
                     <li><a class="dropdown-item" href="products/lt-panels.html"><i class="bi bi-cpu text-primary-custom"></i> LT Panels (PCC, MCC, APFC)</a></li>
                     <li><a class="dropdown-item" href="products/ht-panels.html"><i class="bi bi-lightning-charge text-primary-custom"></i> HT Panels (11kV & 33kV VCB)</a></li>
@@ -73,176 +109,201 @@
           <li class="nav-item">
             <a class="nav-link" href="contact.html">Contact Us</a>
           </li>
+          <li class="nav-item">
+            <a class="nav-link" href="enquiry.html">Enquiry Now</a>
+          </li>
         </ul>
 
-        <div class="d-flex flex-column flex-sm-row align-items-stretch align-items-sm-center gap-2 ms-xl-3 mt-3 mt-xl-0">
+        <!-- Mobile-only CTA row & Desktop Quick Hotline tag -->
+        <div class="d-flex d-xl-none flex-column flex-sm-row align-items-stretch align-items-sm-center gap-2 mt-3">
           <a href="enquiry.html" class="btn btn-primary-custom text-center">
             <i class="bi bi-send-fill"></i> Enquiry Now
           </a>
-          <a href="https://wa.me/919566380232?text=Hello%20A2E%20Power%20System%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" class="btn btn-whatsapp text-center" title="Instant WhatsApp Chat">
-            <i class="bi bi-whatsapp"></i> Chat
+          <a href="https://wa.me/919566380232?text=Hello%20A2E%20Power%20System%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" class="btn btn-whatsapp text-center">
+            <i class="bi bi-whatsapp"></i> Chat on WhatsApp
           </a>
+        </div>
+        <div class="d-none d-xl-flex align-items-center gap-2 text-muted small text-nowrap">
+          <i class="bi bi-geo-alt-fill text-primary-custom"></i>
+          <span class="fw-semibold text-navy">Hosur &bull; Trichy &bull; Chennai &bull; Madurai</span>
         </div>
       </div>
     </div>
   </nav>
 
-  <!-- Hero Section -->
-  <section class="page-hero pt-5 pb-5">
-    <div class="container">
-      <div class="row align-items-center g-5">
-        <div class="col-lg-7">
-          <div class="badge-pill-custom mb-3">
-            <i class="bi bi-patch-check-fill text-primary-custom"></i>
-            <span>Customer Satisfaction at Any Cost &bull; Since 2018</span>
-          </div>
-          <h1 class="display-4 fw-extrabold text-navy mb-3">
-            Customer Satisfaction at Any Cost
-          </h1>
-          <p class="fs-5 text-secondary mb-4">
-            A2E Power System is an engineering leader supporting electrical contractors, panel builders, and industrial plants across India. Specializing in LT &amp; HT Panels, VCB &amp; ACB Breakers, Bus Ducts, Cable Trays, Solar Mounting Structures, and Turnkey Site Electrification.
-          </p>
-          <div class="d-flex flex-wrap gap-3 mb-4">
-            <a href="enquiry.html" class="btn btn-primary-custom btn-lg">
-              <i class="bi bi-whatsapp"></i> Quick WhatsApp Enquiry
-            </a>
-            <a href="#products-section" class="btn btn-outline-navy btn-lg">
-              <i class="bi bi-grid-3x3-gap-fill"></i> View Products
-            </a>
-            <a href="tel:+919566380232" class="btn btn-light border btn-lg text-navy">
-              <i class="bi bi-telephone-fill text-danger"></i> +91 95663 80232
-            </a>
-          </div>
+  <!-- Full-Width Hero Slider Carousel (Reference Corporate UI) -->
+  <section class="hero-mb-carousel">
+    <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5000">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
 
-          <!-- Quick Trust Badges -->
-          <div class="row g-3 pt-3 border-top border-light-subtle">
-            <div class="col-sm-4">
-              <div class="d-flex align-items-center gap-2">
-                <i class="bi bi-shield-fill-check fs-2 text-primary-custom"></i>
-                <div>
-                  <strong class="d-block text-navy">100% Satisfaction</strong>
-                  <span class="small text-muted">Quality Assured</span>
-                </div>
-              </div>
-            </div>
-            <div class="col-sm-4">
-              <div class="d-flex align-items-center gap-2">
-                <i class="bi bi-clock-fill fs-2 text-warning"></i>
-                <div>
-                  <strong class="d-block text-navy">24*7 Support</strong>
-                  <span class="small text-muted">Mon to Sun Helpline</span>
-                </div>
-              </div>
-            </div>
-            <div class="col-sm-4">
-              <div class="d-flex align-items-center gap-2">
-                <i class="bi bi-geo-alt-fill fs-2 text-info"></i>
-                <div>
-                  <strong class="d-block text-navy">4 Branch Hubs</strong>
-                  <span class="small text-muted">Hosur &bull; TN Network</span>
+      <div class="carousel-inner">
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+          <div class="hero-mb-slide" style="background-image: url('assets/images/hero-1.jpg');">
+            <div class="container">
+              <div class="hero-mb-content">
+                <span class="badge bg-primary-custom text-white px-3 py-2 mb-3 text-uppercase fw-semibold" style="letter-spacing: 0.05em;">
+                  Est. 2018 &bull; GSTIN: 33DKIPK7580J2ZP
+                </span>
+                <h1>Customer Satisfaction at Any Cost</h1>
+                <p>
+                  A2E Power System engineers and manufactures LT &amp; HT Panels, PCC, MCC, APFC, AMF, PLC Automation Panels, Bus Ducts, Cable Trays, and Turnkey Site Electrification across India.
+                </p>
+                <div class="d-flex flex-wrap gap-3">
+                  <a href="#products-section" class="btn btn-outline-light btn-lg px-4 fw-semibold">
+                    Explore Products
+                  </a>
+                  <a href="enquiry.html" class="btn btn-primary-custom btn-lg px-4">
+                    <i class="bi bi-whatsapp"></i> Quick Enquiry
+                  </a>
                 </div>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- Hero Right Media -->
-        <div class="col-lg-5">
-          <div class="position-relative">
-            <div class="card border-0 shadow-xl overflow-hidden rounded-4">
-              <div class="card-header bg-navy text-white d-flex justify-content-between align-items-center py-2 px-3">
-                <span class="small fw-semibold"><i class="bi bi-play-circle-fill text-danger me-1"></i> Live Real-Time Site Work Footage</span>
-                <span class="badge bg-danger">MP4 Video</span>
-              </div>
-              <div class="video-player-wrapper">
-                <video controls playsinline preload="metadata" poster="assets/images/video1_poster.jpg" class="w-100 d-block" style="max-height: 320px; object-fit: cover;">
-                  <source src="assets/videos/video.mp4" type="video/mp4">
-                  Your browser does not support HTML5 video.
-                </video>
-              </div>
-              <div class="card-body bg-white p-3">
-                <div class="d-flex justify-content-between align-items-center">
-                  <div>
-                    <h6 class="mb-0 text-navy fw-bold">Industrial Switchgear Assembly</h6>
-                    <small class="text-muted">Busbar dressing &amp; testing on site</small>
-                  </div>
-                  <a href="videos.html" class="btn btn-sm btn-outline-danger">All Videos <i class="bi bi-arrow-right"></i></a>
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+          <div class="hero-mb-slide" style="background-image: url('assets/images/hero-2.jpg');">
+            <div class="container">
+              <div class="hero-mb-content">
+                <span class="badge bg-primary-custom text-white px-3 py-2 mb-3 text-uppercase fw-semibold" style="letter-spacing: 0.05em;">
+                  IS 8623 &amp; IEC 61439 Compliant
+                </span>
+                <h2>Custom LT &amp; HT Switchgear Panel Builders</h2>
+                <p>
+                  Precision CRCA sheet metal fabrication, electrolytic copper busbar assemblies, and 100% routine-tested PCC, MCC, VFD, Fire, and 11kV / 33kV VCB panels from Hosur to all of Tamil Nadu.
+                </p>
+                <div class="d-flex flex-wrap gap-3">
+                  <a href="products/lt-panels.html" class="btn btn-outline-light btn-lg px-4 fw-semibold">
+                    LT &amp; HT Switchgear
+                  </a>
+                  <a href="contact.html" class="btn btn-primary-custom btn-lg px-4">
+                    Contact Branches
+                  </a>
                 </div>
               </div>
             </div>
+          </div>
+        </div>
 
-            <!-- Floating Stat Bubble -->
-            <div class="position-absolute bottom-0 start-0 translate-middle-x d-none d-sm-block bg-white p-3 rounded-3 shadow border" style="margin-left: 20px; margin-bottom: -15px;">
-              <div class="d-flex align-items-center gap-2">
-                <div class="bg-primary-custom text-white rounded-circle p-2 d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">
-                  <i class="bi bi-lightning-charge-fill fs-5"></i>
-                </div>
-                <div>
-                  <strong class="d-block text-navy">GST: 33DKIPK7580J2ZP</strong>
-                  <span class="small text-muted">Govt Registered Vendor</span>
+        <!-- Slide 3 -->
+        <div class="carousel-item">
+          <div class="hero-mb-slide" style="background-image: url('assets/images/hero-3.jpg');">
+            <div class="container">
+              <div class="hero-mb-content">
+                <span class="badge bg-primary-custom text-white px-3 py-2 mb-3 text-uppercase fw-semibold" style="letter-spacing: 0.05em;">
+                  24*7 Engineering Support
+                </span>
+                <h2>VCB &amp; ACB Service, Retrofits &amp; Site Works</h2>
+                <p>
+                  Rapid industrial breakdown response across Hosur, Trichy, Chennai &amp; Madurai — breaker overhauls, CRM testing, panel refurbishment, solar supports, and turnkey plant cabling.
+                </p>
+                <div class="d-flex flex-wrap gap-3">
+                  <a href="products/breakers.html" class="btn btn-outline-light btn-lg px-4 fw-semibold">
+                    Breaker &amp; Site Services
+                  </a>
+                  <a href="https://wa.me/919566380232?text=Hello%20A2E%20Power%20System%2C%20I%20would%20like%20to%20enquire%20about%20electrical%20services." target="_blank" class="btn btn-whatsapp btn-lg px-4">
+                    <i class="bi bi-whatsapp"></i> Chat 24*7
+                  </a>
                 </div>
               </div>
             </div>
           </div>
         </div>
       </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev" aria-label="Previous Slide">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next" aria-label="Next Slide">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      </button>
     </div>
   </section>
 
-  <!-- Company Intro Section -->
-  <section class="py-5 bg-white">
-    <div class="container">
-      <div class="row align-items-center g-5">
-        <div class="col-lg-6">
-          <div class="row g-3">
-            <div class="col-6">
-              <img src="assets/images/panel_interior_1.jpg" alt="A2E Panel Manufacturing" class="img-fluid rounded-3 shadow-sm border mb-3 w-100" style="height: 180px; object-fit: cover;">
-              <img src="assets/images/busbar_wiring_1.jpg" alt="A2E Busbar Wiring" class="img-fluid rounded-3 shadow-sm border w-100" style="height: 220px; object-fit: cover;">
-            </div>
-            <div class="col-6 pt-4">
-              <img src="assets/images/switchgear_1.jpg" alt="A2E Switchgear Assembly" class="img-fluid rounded-3 shadow-sm border mb-3 w-100" style="height: 220px; object-fit: cover;">
-              <img src="assets/images/site_work_1.jpg" alt="A2E Industrial Site Work" class="img-fluid rounded-3 shadow-sm border w-100" style="height: 180px; object-fit: cover;">
-            </div>
+  <!-- Welcome / About Us Section (Reference Corporate Split Design) -->
+  <section class="py-5 bg-white" id="about-section">
+    <div class="container py-2">
+      <div class="row align-items-start g-5">
+        <!-- Left Column: Welcome Narrative & Standards -->
+        <div class="col-lg-7">
+          <span class="text-uppercase fw-bold text-navy small" style="letter-spacing: 0.08em;">Welcome To</span>
+          <h2 class="fw-extrabold text-primary-custom text-uppercase mt-1 mb-0" style="font-size: 1.75rem; line-height: 1.3;">
+            A2E Power System &ndash; Electrical Control Panels &amp; Industrial Engineering
+          </h2>
+          <div class="title-lines-left" aria-hidden="true">
+            <span class="l-1"></span>
+            <span class="l-2"></span>
+            <span class="l-3"></span>
           </div>
-        </div>
-        <div class="col-lg-6">
-          <div class="badge-pill-custom mb-3">About A2E Power System</div>
-          <h2 class="section-title">Delivering High-Quality Electrical Solutions Across India</h2>
-          <p class="text-body lead">
-            <strong>"A2E Power System"</strong> supports electrical contractors, cable tray installers, and panel builders. Established in the year <strong>2018</strong> with an ambition to fulfill the comprehensive needs of customers requiring specialized services in the electrical field.
+
+          <p class="text-body">
+            <strong>"A2E Power System"</strong> supports electrical contractors, cable tray installers, and panel builders. Established in the year <strong>2018</strong> with an ambition to deliver the comprehensive needs of customers requiring specialized services in the "Electrical Field".
           </p>
           <p class="text-secondary">
-            For years, we have provided premium quality service and customer satisfaction in all our works. We carry out electrical installation and panel works, earthing, lighting, LT &amp; HT products sale and service for large-scale industries. We are widely involved in manufacturing panel boards, control panels, bus ducts, cable trays, and solar structures. Starting from <strong>Hosur</strong>, we have extended our services to major cities across India including Trichy, Chennai, and Madurai.
+            For years, we have provided premium quality service and customer satisfaction in all our works. We carry out electrical installation and panel works, earthing, lighting, LT &amp; HT products sale and service for large-scale industries, and are widely involved in manufacturing panel boards, control panels, bus ducts, cable trays, and solar structures. Starting from <strong>Hosur</strong>, we have extended our quality service across major cities in India including <strong>Trichy, Chennai, and Madurai</strong>.
           </p>
-          <div class="row g-3 mt-2">
-            <div class="col-sm-6">
-              <div class="d-flex align-items-center gap-2">
-                <i class="bi bi-check-circle-fill text-success fs-5"></i>
-                <span class="fw-semibold text-navy">Experienced Engineers &amp; Supervisors</span>
+
+          <h5 class="fw-bold text-navy mt-3 mb-1">"Customer Satisfaction at Any Cost"</h5>
+          <p class="text-muted small mb-3">
+            We have a strong team of experienced engineers, supervisors, technicians, and well-trained labor working diligently to ensure flawless fabrication, safe commissioning, and 24*7 breakdown responsiveness.
+          </p>
+
+          <!-- Compliance & Assurance Badges Strip -->
+          <div class="cert-strip-card">
+            <div class="row g-2 text-center align-items-center">
+              <div class="col-6 col-sm-3 border-end">
+                <div class="fw-bold text-navy small">IS 8623 / IEC</div>
+                <div class="text-muted" style="font-size: 0.72rem;">61439 Compliant</div>
               </div>
-            </div>
-            <div class="col-sm-6">
-              <div class="d-flex align-items-center gap-2">
-                <i class="bi bi-check-circle-fill text-success fs-5"></i>
-                <span class="fw-semibold text-navy">Well-Trained Skilled Technicians</span>
+              <div class="col-6 col-sm-3 border-end">
+                <div class="fw-bold text-primary-custom small">GST Registered</div>
+                <div class="text-muted" style="font-size: 0.72rem;">33DKIPK7580J2ZP</div>
               </div>
-            </div>
-            <div class="col-sm-6">
-              <div class="d-flex align-items-center gap-2">
-                <i class="bi bi-check-circle-fill text-success fs-5"></i>
-                <span class="fw-semibold text-navy">Flawless Fabrication &amp; Testing</span>
+              <div class="col-6 col-sm-3 border-end">
+                <div class="fw-bold text-navy small">100% Tested</div>
+                <div class="text-muted" style="font-size: 0.72rem;">HV &amp; CRM Quality</div>
               </div>
-            </div>
-            <div class="col-sm-6">
-              <div class="d-flex align-items-center gap-2">
-                <i class="bi bi-check-circle-fill text-success fs-5"></i>
-                <span class="fw-semibold text-navy">24*7 Emergency Breakdown Support</span>
+              <div class="col-6 col-sm-3">
+                <div class="fw-bold text-success small">24*7 Support</div>
+                <div class="text-muted" style="font-size: 0.72rem;">Mon to Sun Active</div>
               </div>
             </div>
           </div>
-          <div class="mt-4">
-            <a href="about.html" class="btn btn-outline-navy me-3">Learn More About Us <i class="bi bi-arrow-right"></i></a>
-            <a href="contact.html" class="btn btn-link text-primary-custom fw-bold text-decoration-none">Our Branch Offices &rarr;</a>
+
+          <div class="mt-4 d-flex flex-wrap gap-3">
+            <a href="about.html" class="btn btn-outline-navy">Learn More About Us <i class="bi bi-arrow-right"></i></a>
+            <a href="contact.html" class="btn btn-link text-primary-custom fw-bold text-decoration-none">View Branch Offices &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Right Column: Offset Architectural Framed Workshop Photo & Highlights -->
+        <div class="col-lg-5">
+          <div class="about-frame-wrap mb-3">
+            <div class="about-frame-img">
+              <img src="assets/images/about-workshop.jpg" alt="A2E Power System Control Panel Assembly">
+            </div>
+          </div>
+          <div class="row g-3 mt-1">
+            <div class="col-6">
+              <div class="p-3 rounded-2 bg-navy text-white h-100 d-flex flex-column justify-content-center text-center shadow-sm">
+                <div class="small text-white-50 text-uppercase fw-semibold">Serving Since</div>
+                <div class="fs-4 fw-extrabold text-white">2018</div>
+                <div class="small text-white-50">Hosur Headquarters</div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="p-3 rounded-2 bg-white border text-center h-100 d-flex flex-column justify-content-center shadow-sm">
+                <div class="small text-muted text-uppercase fw-semibold">Regional Network</div>
+                <div class="fs-4 fw-extrabold text-primary-custom">4 Hubs</div>
+                <div class="small text-navy fw-semibold">Hosur &bull; TN Network</div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -869,87 +930,158 @@
     </div>
   </div>
 
-  <!-- Engineering Capabilities Section -->
-  <section class="py-5 bg-white">
+  <!-- Manufacturing Infrastructure Dark Contrast Section (Reference Corporate UI) -->
+  <section class="infra-dark-section" style="background-image: url('assets/images/hero-2.jpg');">
     <div class="container">
-      <div class="text-center section-header">
-        <div class="badge-pill-custom mb-2">Technical Rigor</div>
-        <h2 class="section-title">Our Engineering &amp; Manufacturing Capabilities</h2>
-        <p class="section-subtitle mx-auto">
-          Equipped with modern machinery, testing equipment, and engineering expertise to guarantee superior reliability.
-        </p>
+      <div class="text-center mb-5">
+        <h2 class="text-uppercase fw-bold text-white mb-1" style="font-size: 1.95rem;">
+          Manufacturing <span style="color: #fb7185;">Infrastructure</span>
+        </h2>
+        <div class="catalog-section-divider" aria-hidden="true">
+          <span class="line-1" style="background-color: #ffffff;"></span>
+          <span class="line-2" style="background-color: #fb7185;"></span>
+          <span class="line-3" style="background-color: #ffffff;"></span>
+        </div>
       </div>
 
-      <div class="row g-4">
-        <div class="col-lg-4 col-md-6">
-          <div class="feature-box">
-            <div class="feature-icon-wrapper">
-              <i class="bi bi-cpu"></i>
+      <div class="row g-4 align-items-center">
+        <!-- Left 2x2 Framed Infrastructure Images -->
+        <div class="col-lg-6">
+          <div class="row g-3">
+            <div class="col-6">
+              <div class="infra-photo-card">
+                <img src="assets/images/infra-cnc.jpg" alt="CNC Sheet Metal Cutting Shop" loading="lazy">
+              </div>
             </div>
-            <h4 class="text-navy fw-bold mb-2">Panel Fabrication &amp; Assembly</h4>
-            <p class="text-muted mb-0">
-              In-house CRCA sheet metal cutting, CNC punching, precision bending, multi-tank chemical pre-treatment, and high-durability epoxy polyester powder coating.
-            </p>
+            <div class="col-6">
+              <div class="infra-photo-card">
+                <img src="assets/images/infra-enclosures.jpg" alt="Modular CRCA Enclosure Fabrication" loading="lazy">
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="infra-photo-card">
+                <img src="assets/images/infra-wiring.jpg" alt="Precision Ferruled Panel Wiring" loading="lazy">
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="infra-photo-card">
+                <img src="assets/images/infra-metering.jpg" alt="Relay &amp; Digital Metering Assembly" loading="lazy">
+              </div>
+            </div>
           </div>
         </div>
 
-        <div class="col-lg-4 col-md-6">
-          <div class="feature-box">
-            <div class="feature-icon-wrapper">
-              <i class="bi bi-layers-half"></i>
+        <!-- Right Feature Checklist -->
+        <div class="col-lg-6 ps-lg-4">
+          <h4 class="text-white fw-bold mb-3">Our Key Facilities &amp; Capabilities:</h4>
+          <ul class="infra-feature-list">
+            <li><i class="bi bi-dash-lg"></i> In-House CRCA Panel Fabrication &amp; CNC Cutting Facility</li>
+            <li><i class="bi bi-dash-lg"></i> Experienced Electrical Engineers, Supervisors &amp; Skilled Technicians</li>
+            <li><i class="bi bi-dash-lg"></i> High-Conductivity ETP Copper &amp; Aluminum Busbar Engineering</li>
+            <li><i class="bi bi-dash-lg"></i> Multi-Stage Pretreatment &amp; Epoxy Polyester Powder Coating</li>
+            <li><i class="bi bi-dash-lg"></i> High Voltage Dielectric, CRM Contact Resistance &amp; Megger Testing</li>
+            <li><i class="bi bi-dash-lg"></i> Secondary Current Injection &amp; Numerical Relay Calibration</li>
+            <li><i class="bi bi-dash-lg"></i> VCB &amp; ACB Breaker Retrofitting and On-Site Panel Refurbishment</li>
+            <li><i class="bi bi-dash-lg"></i> Compliance with IS 8623 / IEC 61439 &amp; CEIG Statutory Clearance</li>
+            <li><i class="bi bi-dash-lg"></i> Dedicated Logistics &amp; Ready Dispatch Across Tamil Nadu</li>
+            <li><i class="bi bi-dash-lg"></i> Unmatched 24*7 Emergency Support &ndash; Customer Satisfaction at Any Cost</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Coverage & Capability Meters (Reference Who-We-Are Layout) -->
+  <section class="py-5 bg-white" id="coverage-section">
+    <div class="container py-2">
+      <div class="text-center mb-5">
+        <h2 class="text-uppercase fw-bold text-navy mb-1" style="font-size: 1.9rem;">
+          Engineering Reach &amp; <span class="text-primary-custom">Quality Benchmarks</span>
+        </h2>
+        <div class="catalog-section-divider" aria-hidden="true">
+          <span class="line-1"></span>
+          <span class="line-2"></span>
+          <span class="line-3"></span>
+        </div>
+      </div>
+
+      <div class="row g-5 align-items-center">
+        <!-- Left Progress Bars -->
+        <div class="col-lg-6">
+          <div class="skill-progress-item">
+            <div class="skill-progress-header">
+              <span>Customer Satisfaction Commitment</span>
+              <span class="text-primary-custom">100%</span>
             </div>
-            <h4 class="text-navy fw-bold mb-2">Busbar Engineering</h4>
-            <p class="text-muted mb-0">
-              High-conductivity ETP grade electrolytic copper and aluminum busbars designed with heat shrinkable color-coded insulation sleeves and torque-tightened joints.
-            </p>
+            <div class="skill-progress-track">
+              <div class="skill-progress-fill" style="width: 100%;"></div>
+            </div>
+          </div>
+
+          <div class="skill-progress-item">
+            <div class="skill-progress-header">
+              <span>LT &amp; HT Switchgear Fabrication Quality</span>
+              <span class="text-primary-custom">98%</span>
+            </div>
+            <div class="skill-progress-track">
+              <div class="skill-progress-fill" style="width: 98%;"></div>
+            </div>
+          </div>
+
+          <div class="skill-progress-item">
+            <div class="skill-progress-header">
+              <span>On-Time Panel Delivery &amp; Site Execution</span>
+              <span class="text-primary-custom">96%</span>
+            </div>
+            <div class="skill-progress-track">
+              <div class="skill-progress-fill" style="width: 96%;"></div>
+            </div>
+          </div>
+
+          <div class="skill-progress-item mb-0">
+            <div class="skill-progress-header">
+              <span>24*7 Breakdown &amp; Service Coverage</span>
+              <span class="text-primary-custom">99%</span>
+            </div>
+            <div class="skill-progress-track">
+              <div class="skill-progress-fill" style="width: 99%;"></div>
+            </div>
           </div>
         </div>
 
-        <div class="col-lg-4 col-md-6">
-          <div class="feature-box">
-            <div class="feature-icon-wrapper">
-              <i class="bi bi-activity"></i>
+        <!-- Right Description & Branch Summary -->
+        <div class="col-lg-6">
+          <p class="text-body mb-3">
+            <strong>A2E Power System</strong> manufactures, services, and installs Power Distribution Boards (PDB), Power Control Centres (PCC), Motor Control Centres (MCC), High Tension Panels (HT 11kV/33kV), Low Tension Panels (LT), Automatic Power Factor Panels (APFC), Auto Main Failure Panels (AMF), Sub-Distribution Panels, AC Drive (VFD) Panels, Outdoor Feeder Pillars, Fire Control Panels, PLC Automation Cabinets, Busbar Chambers, and Control Desks.
+          </p>
+          <p class="text-secondary mb-4">
+            We also execute turnkey industrial electrical site works, perforated and ladder cable trays, solar mounting structures, three-phase UPS systems, and 24*7 breaker overhauls across <strong>Hosur, Trichy, Chennai, and Madurai</strong>.
+          </p>
+          <div class="row g-2">
+            <div class="col-6 col-sm-3">
+              <div class="p-2 px-3 bg-light border rounded text-center">
+                <div class="fw-bold text-navy small">Hosur</div>
+                <div class="text-muted" style="font-size: 0.72rem;">Headquarters</div>
+              </div>
             </div>
-            <h4 class="text-navy fw-bold mb-2">High Voltage Testing</h4>
-            <p class="text-muted mb-0">
-              Rigorous dielectric high voltage (HV) insulation testing, secondary current injection, megger insulation resistance testing, and contact resistance checks.
-            </p>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6">
-          <div class="feature-box">
-            <div class="feature-icon-wrapper">
-              <i class="bi bi-wrench-adjustable"></i>
+            <div class="col-6 col-sm-3">
+              <div class="p-2 px-3 bg-light border rounded text-center">
+                <div class="fw-bold text-navy small">Trichy</div>
+                <div class="text-muted" style="font-size: 0.72rem;">Regional Hub</div>
+              </div>
             </div>
-            <h4 class="text-navy fw-bold mb-2">Retrofitting &amp; Overhauls</h4>
-            <p class="text-muted mb-0">
-              Seamless retrofitting of obsolete air and vacuum circuit breakers with contemporary high-efficiency breakers without needing complete panel replacements.
-            </p>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6">
-          <div class="feature-box">
-            <div class="feature-icon-wrapper">
-              <i class="bi bi-shield-lock"></i>
+            <div class="col-6 col-sm-3">
+              <div class="p-2 px-3 bg-light border rounded text-center">
+                <div class="fw-bold text-navy small">Chennai</div>
+                <div class="text-muted" style="font-size: 0.72rem;">Regional Hub</div>
+              </div>
             </div>
-            <h4 class="text-navy fw-bold mb-2">Safety &amp; Compliance</h4>
-            <p class="text-muted mb-0">
-              Full compliance with IS 8623 / IEC 61439 standards, safety interlocks, door defeat mechanisms, earthing bus continuity, and CEIG inspection clearance.
-            </p>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6">
-          <div class="feature-box">
-            <div class="feature-icon-wrapper">
-              <i class="bi bi-headset"></i>
+            <div class="col-6 col-sm-3">
+              <div class="p-2 px-3 bg-light border rounded text-center">
+                <div class="fw-bold text-navy small">Madurai</div>
+                <div class="text-muted" style="font-size: 0.72rem;">Regional Hub</div>
+              </div>
             </div>
-            <h4 class="text-navy fw-bold mb-2">24*7 Rapid Site Support</h4>
-            <p class="text-muted mb-0">
-              Round-the-clock emergency mobilization team for industrial breakdown services, breaker trip diagnostics, cable fault rectification, and power restoration.
-            </p>
           </div>
         </div>
       </div>
@@ -961,8 +1093,8 @@
     <div class="container">
       <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-4">
         <div>
-          <div class="badge-pill-custom mb-2">Real Site Work Videos</div>
-          <h2 class="section-title mb-0">Watch Our Teams in Action</h2>
+          <span class="text-uppercase fw-bold small text-primary-custom">Real Site Work Videos</span>
+          <h2 class="section-title mb-0 mt-1">Watch Our Teams in Action</h2>
         </div>
         <a href="videos.html" class="btn btn-outline-navy mt-3 mt-md-0">Explore Full Video Gallery &rarr;</a>
       </div>
@@ -971,7 +1103,7 @@
         <div class="col-lg-6">
           <div class="video-card">
             <div class="video-player-wrapper">
-              <video controls playsinline preload="metadata" poster="assets/images/video1_poster.jpg" class="w-100">
+              <video controls playsinline preload="metadata" poster="assets/images/video1-poster.jpg" class="w-100">
                 <source src="assets/videos/video.mp4" type="video/mp4">
                 Your browser does not support HTML5 video.
               </video>
@@ -993,7 +1125,7 @@
         <div class="col-lg-6">
           <div class="video-card">
             <div class="video-player-wrapper">
-              <video controls playsinline preload="metadata" poster="assets/images/video2_poster.jpg" class="w-100">
+              <video controls playsinline preload="metadata" poster="assets/images/video2-poster.jpg" class="w-100">
                 <source src="assets/videos/video2.mp4" type="video/mp4">
                 Your browser does not support HTML5 video.
               </video>
@@ -1018,9 +1150,14 @@
   <!-- Projects Showcase Section -->
   <section class="py-5 bg-white">
     <div class="container">
-      <div class="text-center section-header">
-        <div class="badge-pill-custom mb-2">Proven Track Record</div>
-        <h2 class="section-title">Recent Dedicated Projects</h2>
+      <div class="text-center section-header mb-4">
+        <span class="text-uppercase fw-bold small text-primary-custom">Proven Track Record</span>
+        <h2 class="section-title mb-1 mt-1">Recent Dedicated Projects</h2>
+        <div class="catalog-section-divider" aria-hidden="true">
+          <span class="line-1"></span>
+          <span class="line-2"></span>
+          <span class="line-3"></span>
+        </div>
         <p class="section-subtitle mx-auto">
           Over 500+ successful installations across industrial manufacturing, processing units, commercial developments, and substations.
         </p>
@@ -1030,7 +1167,7 @@
         <div class="col-lg-4 col-md-6">
           <div class="project-card">
             <div class="project-img-box">
-              <img src="assets/images/busbar_wiring_1.jpg" alt="Automotive Plant Switchboard" loading="lazy">
+              <img src="assets/images/project-pcc.jpg" alt="4000A Main PCC Installation" loading="lazy">
             </div>
             <div class="p-3">
               <span class="badge bg-light text-navy border mb-2">Automotive Industry &bull; Hosur</span>
@@ -1043,7 +1180,7 @@
         <div class="col-lg-4 col-md-6">
           <div class="project-card">
             <div class="project-img-box">
-              <img src="assets/images/switchgear_1.jpg" alt="11kV Substation Switchgear" loading="lazy">
+              <img src="assets/images/project-ht.jpg" alt="11kV HT VCB Substation Switchgear" loading="lazy">
             </div>
             <div class="p-3">
               <span class="badge bg-light text-navy border mb-2">Manufacturing Hub &bull; Chennai</span>
@@ -1056,7 +1193,7 @@
         <div class="col-lg-4 col-md-6">
           <div class="project-card">
             <div class="project-img-box">
-              <img src="assets/images/panel_refurbish_1.jpg" alt="Textile Mill Panel Refurbishment" loading="lazy">
+              <img src="assets/images/panel-refurbish.jpg" alt="Substation Panel Refurbishment" loading="lazy">
             </div>
             <div class="p-3">
               <span class="badge bg-light text-navy border mb-2">Textile Mill &bull; Trichy</span>
@@ -1073,98 +1210,8 @@
     </div>
   </section>
 
-  <!-- Why Choose Us Section -->
-  <section class="py-5 bg-light-alt">
-    <div class="container">
-      <div class="row align-items-center g-5">
-        <div class="col-lg-6">
-          <div class="badge-pill-custom mb-3">The A2E Advantage</div>
-          <h2 class="section-title">Why Leading Industrial Clients Trust A2E Power System</h2>
-          <p class="text-body">
-            Our company philosophy is grounded in one unwavering commitment: <strong>"Customer Satisfaction at Any Cost"</strong>. We partner with industries to ensure uninterrupted power distribution, total statutory safety, and uncompromising technical quality.
-          </p>
-
-          <div class="vstack gap-3 mt-4">
-            <div class="d-flex align-items-start gap-3 p-3 bg-white rounded-3 border">
-              <div class="bg-primary-light text-primary-custom rounded-circle p-2 fs-5">
-                <i class="bi bi-clock-history"></i>
-              </div>
-              <div>
-                <h6 class="text-navy fw-bold mb-1">Unmatched 24*7 Support</h6>
-                <p class="text-muted small mb-0">Round-the-clock availability for critical plant emergencies, scheduled maintenance, and technical queries across all 7 days of the week.</p>
-              </div>
-            </div>
-
-            <div class="d-flex align-items-start gap-3 p-3 bg-white rounded-3 border">
-              <div class="bg-primary-light text-primary-custom rounded-circle p-2 fs-5">
-                <i class="bi bi-trophy"></i>
-              </div>
-              <div>
-                <h6 class="text-navy fw-bold mb-1">Engineering Excellence Since 2018</h6>
-                <p class="text-muted small mb-0">Deep domain experience in power switchgear, vacuum technology, cable management, and high-voltage industrial installations.</p>
-              </div>
-            </div>
-
-            <div class="d-flex align-items-start gap-3 p-3 bg-white rounded-3 border">
-              <div class="bg-primary-light text-primary-custom rounded-circle p-2 fs-5">
-                <i class="bi bi-geo-alt"></i>
-              </div>
-              <div>
-                <h6 class="text-navy fw-bold mb-1">Statewide Presence Across Tamil Nadu</h6>
-                <p class="text-muted small mb-0">Strategic branch operations in Hosur, Trichy, Chennai, and Madurai ensure rapid mobilization and personalized regional service.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Right Side: Branch Locations Overview -->
-        <div class="col-lg-6">
-          <div class="card border-0 shadow-lg rounded-4 p-4 bg-white">
-            <div class="d-flex align-items-center justify-content-between border-bottom pb-3 mb-3">
-              <div>
-                <h4 class="text-navy fw-bold mb-0">Branch Network</h4>
-                <small class="text-muted">Serving Industries Statewide</small>
-              </div>
-              <span class="badge bg-success"><i class="bi bi-broadcast"></i> Active 24/7</span>
-            </div>
-
-            <div class="vstack gap-3">
-              <div class="p-3 bg-light rounded-3 border-start border-danger border-4">
-                <h6 class="text-navy fw-bold mb-1">1. Hosur (Headquarters)</h6>
-                <p class="text-muted small mb-1"><i class="bi bi-geo-alt text-danger"></i> TNBH Bangalore road, Hosur - 635109.</p>
-                <div class="small"><i class="bi bi-telephone text-primary-custom"></i> +91 95663 80232 / +91 99409 68373</div>
-              </div>
-
-              <div class="p-3 bg-light rounded-3 border-start border-primary border-4">
-                <h6 class="text-navy fw-bold mb-1">2. Trichy Branch</h6>
-                <p class="text-muted small mb-1"><i class="bi bi-geo-alt text-primary"></i> K.K.Nagar, Manapparai, Trichy.</p>
-                <div class="small"><i class="bi bi-telephone text-primary-custom"></i> +91 95663 80232 / +91 94990 24731</div>
-              </div>
-
-              <div class="p-3 bg-light rounded-3 border-start border-info border-4">
-                <h6 class="text-navy fw-bold mb-1">3. Chennai Branch</h6>
-                <p class="text-muted small mb-1"><i class="bi bi-geo-alt text-info"></i> Singaperumal Kovil street, Poonamallee, Chennai.</p>
-                <div class="small"><i class="bi bi-telephone text-primary-custom"></i> +91 95663 80232 / +91 84285 14397</div>
-              </div>
-
-              <div class="p-3 bg-light rounded-3 border-start border-warning border-4">
-                <h6 class="text-navy fw-bold mb-1">4. Madurai Branch</h6>
-                <p class="text-muted small mb-1"><i class="bi bi-geo-alt text-warning"></i> Perunkudi, Madurai.</p>
-                <div class="small"><i class="bi bi-telephone text-primary-custom"></i> +91 95663 80232 / +91 99409 68373</div>
-              </div>
-            </div>
-
-            <div class="mt-3 text-center">
-              <a href="contact.html" class="btn btn-outline-navy w-100">View Detailed Branch Addresses &amp; Maps &rarr;</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- CTA Banner -->
-  <section class="py-5 bg-white">
+  <section class="py-5 bg-light-alt">
     <div class="container">
       <div class="cta-banner">
         <div class="row align-items-center">
@@ -1172,7 +1219,7 @@
             <span class="badge bg-warning text-dark fw-bold mb-2 text-uppercase">Emergency Electrical Services</span>
             <h2 class="display-6 fw-bold text-white mb-2">Need Rapid Power Engineering Assistance?</h2>
             <p class="text-white-50 mb-4 mb-lg-0 fs-5">
-              Contact our 24/7 dedicated engineering support team right now via direct phone or WhatsApp Click-to-Chat.
+              Contact our 24/7 dedicated engineering support team across Hosur, Trichy, Chennai &amp; Madurai right now via phone or WhatsApp.
             </p>
           </div>
           <div class="col-lg-4 text-lg-end">
@@ -1190,79 +1237,95 @@
     </div>
   </section>
 
-  <!-- Footer Component -->
-  <footer class="footer-corporate">
+  <!-- Footer Component (Corporate Architecture matching Reference UI) -->
+  <footer id="footer" class="footer-corporate footer-mb-style">
     <div class="container">
-      <div class="row g-4">
-        <!-- Col 1: About & Motto -->
-        <div class="col-lg-4 col-md-6">
-          <div class="footer-logo mb-3">
-            <img src="assets/logo/logo-transparent.png" alt="A2E Power System" class="bg-white p-2 rounded shadow-sm" style="height: 48px; width: auto; max-width: 190px; object-fit: contain;">
+      <!-- Top Intro Row -->
+      <div class="row g-4 align-items-center pb-4 mb-4 border-bottom border-secondary border-opacity-25">
+        <div class="col-lg-3 col-md-4">
+          <div class="bg-white p-3 rounded-2 shadow-sm d-inline-block mb-3">
+            <img src="assets/logo/logo-transparent.png" alt="A2E Power System" style="height: 50px; width: auto; object-fit: contain;">
           </div>
-          <p class="text-white-50 mb-3">
-            <strong>A2E Power System</strong> supports electrical contractors, panel builders, and industrial infrastructures. Established in 2018 with an uncompromised ambition to deliver top-tier electrical engineering excellence.
+          <div class="p-2 px-3 rounded border border-secondary border-opacity-50 bg-dark bg-opacity-50 small">
+            <div class="text-white fw-bold">"Customer Satisfaction at Any Cost"</div>
+            <div class="text-white-50" style="font-size: 0.78rem;">GSTIN: <strong class="text-white">33DKIPK7580J2ZP</strong> &bull; Est. 2018</div>
+          </div>
+        </div>
+        <div class="col-lg-9 col-md-8">
+          <p class="text-white-50 mb-2">
+            <strong class="text-white">A2E Power System</strong> supports electrical contractors, cable tray installers, and panel builders across India. Since 2018, we have manufactured LT &amp; HT panel boards, control panels, bus ducts, cable trays, and solar structures alongside industrial electrical site execution, earthing, lighting, and breaker servicing.
           </p>
-          <div class="p-3 rounded bg-navy-dark border border-secondary border-opacity-25 mb-3">
-            <div class="text-warning small text-uppercase fw-bold"><i class="bi bi-award-fill me-1"></i> Company Headline</div>
-            <div class="text-white fw-bold fs-6">"Customer Satisfaction at Any Cost"</div>
-            <div class="small text-info">A2E Power System - 100% Satisfaction Guarantee</div>
-          </div>
-          <div class="small text-muted">
-            <span class="d-block"><i class="bi bi-shield-check text-success me-1"></i> GSTIN: <strong>33DKIPK7580J2ZP</strong></span>
-            <span class="d-block"><i class="bi bi-calendar-check text-info me-1"></i> Serving Industry Since <strong>2018</strong></span>
-          </div>
+          <p class="text-white-50 mb-2">
+            Our engineered control panels and switchboards power automotive facilities, textile mills, manufacturing plants, processing hubs, commercial buildings, and substations across <strong class="text-white">Hosur, Trichy, Chennai, and Madurai</strong>.
+          </p>
+          <h5 class="text-light fw-bold mb-1 mt-2" style="color: #e2e8f0 !important;">24*7 Dedicated Engineering Support &amp; 100% Routine Factory Testing</h5>
+          <p class="small text-white-50 mb-0">Strict adherence to IS 8623, IEC 61439, IEC 62271, and CEIG statutory safety norms across all manufactured assemblies.</p>
         </div>
+      </div>
 
-        <!-- Col 2: Products & Solutions -->
+      <!-- Bottom 4 Columns -->
+      <div class="row g-4">
+        <!-- Col 1: Links -->
         <div class="col-lg-3 col-md-6">
-          <h5>Products &amp; Services</h5>
-          <ul class="footer-links">
-            <li><a href="products/lt-panels.html"><i class="bi bi-chevron-right"></i> Low Tension (LT) Panels</a></li>
-            <li><a href="products/ht-panels.html"><i class="bi bi-chevron-right"></i> High Tension (HT) Panels</a></li>
-            <li><a href="products/breakers.html"><i class="bi bi-chevron-right"></i> VCB &amp; ACB Breakers</a></li>
-            <li><a href="products/refurbishment.html"><i class="bi bi-chevron-right"></i> LT &amp; HT Panel Refurbishment</a></li>
-            <li><a href="products/solar.html"><i class="bi bi-chevron-right"></i> Solar Panels &amp; Supports</a></li>
-            <li><a href="products/cable-trays.html"><i class="bi bi-chevron-right"></i> Perforated &amp; Ladder Cable Trays</a></li>
-            <li><a href="products/electrical-services.html"><i class="bi bi-chevron-right"></i> Site Work &amp; Electrician Work</a></li>
-            <li><a href="products/ups.html"><i class="bi bi-chevron-right"></i> 3-Phase UPS &amp; Battery Systems</a></li>
+          <h5 class="footer-widget-title">Links</h5>
+          <div class="footer-small-title">
+            <span class="f-line-1"></span>
+            <span class="f-line-2"></span>
+          </div>
+          <ul class="footer-links footer-list-dashed">
+            <li><a href="index.html">&raquo; Home</a></li>
+            <li><a href="about.html">&raquo; About Us</a></li>
+            <li><a href="projects.html">&raquo; Projects Showcase</a></li>
+            <li><a href="videos.html">&raquo; Video Gallery</a></li>
+            <li><a href="contact.html">&raquo; Branch Offices &amp; Maps</a></li>
+            <li><a href="enquiry.html">&raquo; WhatsApp Enquiry Form</a></li>
           </ul>
         </div>
 
-        <!-- Col 3: Quick Links & Media -->
-        <div class="col-lg-2 col-md-6">
-          <h5>Quick Links</h5>
-          <ul class="footer-links">
-            <li><a href="index.html"><i class="bi bi-chevron-right"></i> Home Page</a></li>
-            <li><a href="about.html"><i class="bi bi-chevron-right"></i> About Us</a></li>
-            <li><a href="projects.html"><i class="bi bi-chevron-right"></i> Projects Showcase</a></li>
-            <li><a href="videos.html"><i class="bi bi-chevron-right"></i> Video Gallery</a></li>
-            <li><a href="contact.html"><i class="bi bi-chevron-right"></i> Contact Branches</a></li>
-            <li><a href="enquiry.html"><i class="bi bi-chevron-right"></i> WhatsApp Enquiry</a></li>
-            <li><a href="https://wa.me/919566380232?text=Hello%20A2E%20Power%20System" target="_blank"><i class="bi bi-whatsapp text-success"></i> Direct WhatsApp</a></li>
+        <!-- Col 2: Products -->
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-widget-title">Panels &amp; Switchgear</h5>
+          <div class="footer-small-title">
+            <span class="f-line-1"></span>
+            <span class="f-line-2"></span>
+          </div>
+          <ul class="footer-links footer-list-dashed">
+            <li><a href="products/lt-panels.html">&raquo; Power Distribution Board (PDB)</a></li>
+            <li><a href="products/lt-panels.html">&raquo; Power Control Centre (PCC)</a></li>
+            <li><a href="products/lt-panels.html">&raquo; Motor Control Centre (MCC)</a></li>
+            <li><a href="products/ht-panels.html">&raquo; High Tension Panel (11kV / 33kV)</a></li>
+            <li><a href="products/lt-panels.html">&raquo; APFC &amp; AMF Control Panels</a></li>
+            <li><a href="products/electrical-services.html">&raquo; PLC, VFD &amp; Fire Panels</a></li>
           </ul>
         </div>
 
-        <!-- Col 4: Corporate Contacts -->
+        <!-- Col 3: Services & Infrastructure -->
         <div class="col-lg-3 col-md-6">
-          <h5>Branch Offices &amp; 24*7 Support</h5>
-          <div class="footer-contact-item">
-            <i class="bi bi-geo-alt-fill"></i>
-            <div>
-              <strong class="text-white d-block">Hosur (Head Office):</strong>
-              TNBH Bangalore road, Hosur - 635109.
-            </div>
+          <h5 class="footer-widget-title">Services &amp; Infrastructure</h5>
+          <div class="footer-small-title">
+            <span class="f-line-1"></span>
+            <span class="f-line-2"></span>
           </div>
-          <div class="footer-contact-item">
-            <i class="bi bi-buildings-fill"></i>
-            <div>
-              <strong class="text-white d-block">Branches across Tamil Nadu:</strong>
-              Trichy &bull; Chennai &bull; Madurai
-            </div>
+          <ul class="footer-links footer-list-dashed">
+            <li><a href="products/breakers.html">&raquo; VCB &amp; ACB Breakers Service</a></li>
+            <li><a href="products/refurbishment.html">&raquo; LT &amp; HT Panel Refurbishment</a></li>
+            <li><a href="products/solar.html">&raquo; Solar Panels &amp; Supports</a></li>
+            <li><a href="products/cable-trays.html">&raquo; Ladder &amp; Perforated Cable Trays</a></li>
+            <li><a href="products/electrical-services.html">&raquo; Site Work &amp; Electrician Team</a></li>
+            <li><a href="products/ups.html">&raquo; 3-Phase UPS &amp; Battery Banks</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Quick Contact -->
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-widget-title">Quick Contact</h5>
+          <div class="footer-small-title">
+            <span class="f-line-1"></span>
+            <span class="f-line-2"></span>
           </div>
           <div class="footer-contact-item">
             <i class="bi bi-telephone-fill"></i>
             <div>
-              <strong class="text-white d-block">Support Lines (24*7):</strong>
               <a href="tel:+919566380232" class="text-white-50 text-decoration-none d-block">+91 95663 80232</a>
               <a href="tel:+919940968373" class="text-white-50 text-decoration-none d-block">+91 99409 68373</a>
               <a href="tel:+918428514397" class="text-white-50 text-decoration-none d-block">+91 84285 14397</a>
@@ -1272,25 +1335,39 @@
           <div class="footer-contact-item">
             <i class="bi bi-envelope-fill"></i>
             <div>
-              <strong class="text-white d-block">Official Emails:</strong>
               <a href="mailto:a2epowersystem@outlook.com" class="text-white-50 text-decoration-none d-block">a2epowersystem@outlook.com</a>
               <a href="mailto:a2epowersystem@peoplewholesaler.com" class="text-white-50 text-decoration-none d-block">a2epowersystem@peoplewholesaler.com</a>
             </div>
+          </div>
+          <div class="footer-contact-item">
+            <i class="bi bi-geo-alt-fill"></i>
+            <div>
+              TNBH Bangalore Road, Hosur - 635109<br>
+              <small class="text-white-50">Branches: Trichy &bull; Chennai &bull; Madurai</small>
+            </div>
+          </div>
+          <div class="mt-3 d-flex gap-2">
+            <a href="https://wa.me/919566380232?text=Hello%20A2E%20Power%20System" target="_blank" class="btn btn-whatsapp btn-sm px-3">
+              <i class="bi bi-whatsapp"></i> WhatsApp
+            </a>
+            <a href="enquiry.html" class="btn btn-primary-custom btn-sm px-3">
+              <i class="bi bi-envelope-paper"></i> Enquiry
+            </a>
           </div>
         </div>
       </div>
 
       <!-- Bottom Bar -->
-      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-3 mt-4 pt-3 border-top border-secondary border-opacity-25">
         <div>
-          &copy; 2018 - 2026 <strong>A2E Power System</strong>. All Rights Reserved.
+          Copyright &copy; 2018 - 2026 <strong class="text-white">A2E Power System</strong>. All Rights Reserved.
         </div>
         <div class="d-flex align-items-center gap-3 flex-wrap justify-content-center">
           <span class="text-white-50">GSTIN: 33DKIPK7580J2ZP</span>
           <span class="text-muted">&bull;</span>
-          <a href="contact.html" class="text-muted text-decoration-none">Privacy &amp; Terms</a>
+          <a href="contact.html" class="text-white-50 text-decoration-none">Branch Locations</a>
           <span class="text-muted">&bull;</span>
-          <a href="enquiry.html" class="text-muted text-decoration-none">Enquiry</a>
+          <a href="enquiry.html" class="text-white-50 text-decoration-none">Enquiry</a>
         </div>
       </div>
     </div>
