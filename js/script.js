@@ -43,26 +43,48 @@
   }
 
   /**
-   * Mobile Navbar Behavior: Auto close on link click & touch friendly
+   * Mobile Horizontal Navbar & Products Panel Behavior
    */
   function initMobileNavBehavior() {
-    const navbarCollapse = document.getElementById('navbarMain');
-    if (!navbarCollapse) return;
+    const navbar = document.querySelector('.navbar-custom');
+    const navList = document.querySelector('.mobile-nav-horizontal');
+    const dropdownToggle = document.querySelector('.navbar-custom .dropdown-toggle');
+    const mobilePanel = document.getElementById('mobileProductsPanel');
+    if (!navbar || !navList) return;
 
-    // Close mobile collapse when user clicks non-dropdown nav link
-    const navLinks = navbarCollapse.querySelectorAll('.nav-link:not(.dropdown-toggle), .dropdown-item');
-    navLinks.forEach(link => {
-      link.addEventListener('click', () => {
-        if (window.innerWidth < 992 && navbarCollapse.classList.contains('show')) {
-          if (typeof bootstrap !== 'undefined' && bootstrap.Collapse) {
-            const bsCollapse = bootstrap.Collapse.getInstance(navbarCollapse) || new bootstrap.Collapse(navbarCollapse, { toggle: false });
-            bsCollapse.hide();
-          } else {
-            navbarCollapse.classList.remove('show');
+    // Horizontally center the active link inside mobile strip without scrolling vertically
+    const activeLink = navList.querySelector('.nav-link.active');
+    if (activeLink && window.innerWidth < 1200) {
+      const targetLeft = activeLink.offsetLeft - (navList.clientWidth / 2) + (activeLink.clientWidth / 2);
+      navList.scrollLeft = Math.max(0, targetLeft);
+    }
+
+    if (dropdownToggle && mobilePanel) {
+      dropdownToggle.addEventListener('click', (e) => {
+        if (window.innerWidth < 1200) {
+          e.preventDefault();
+          e.stopPropagation();
+          const isOpen = mobilePanel.classList.toggle('is-open');
+          dropdownToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        }
+      });
+
+      document.addEventListener('click', (e) => {
+        if (window.innerWidth < 1200 && mobilePanel.classList.contains('is-open')) {
+          if (!navbar.contains(e.target)) {
+            mobilePanel.classList.remove('is-open');
+            dropdownToggle.setAttribute('aria-expanded', 'false');
           }
         }
       });
-    });
+
+      window.addEventListener('resize', () => {
+        if (window.innerWidth >= 1200 && mobilePanel.classList.contains('is-open')) {
+          mobilePanel.classList.remove('is-open');
+          dropdownToggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+    }
   }
 
   /**

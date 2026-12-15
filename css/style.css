@@ -1492,52 +1492,106 @@ img {
    MOBILE & TABLET RESPONSIVE BREAKPOINTS
    ========================================================================== */
 
-/* Navbar Collapsed Mode (Screens below 1200px) */
+/* Horizontal Mobile & Tablet Navigation Mode (Screens below 1200px) */
 @media (max-width: 1199.98px) {
-  .navbar-collapse {
-    background-color: #ffffff;
-    border-radius: var(--radius-md);
-    padding: 1.25rem;
-    box-shadow: var(--shadow-lg);
-    margin-top: 0.75rem;
-    border: 1px solid var(--border-color);
+  .navbar-custom {
+    padding: 0 !important;
   }
 
-  .navbar-custom .navbar-nav {
-    display: flex;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 0.35rem;
+  .navbar-custom .container {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+
+  #navbarMain {
+    display: block !important;
+    width: 100%;
+    background-color: #fef6f7;
+    border-top: 1px solid #f1e4e7;
+    margin: 0 -0.75rem;
+    padding: 0 0.5rem;
+    width: calc(100% + 1.5rem);
+  }
+
+  .navbar-custom .navbar-nav.mobile-nav-horizontal {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: flex-start;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    gap: 0.2rem;
+    width: 100%;
+    padding: 0.2rem 0.25rem;
+  }
+
+  .navbar-custom .navbar-nav.mobile-nav-horizontal::-webkit-scrollbar {
+    display: none;
+  }
+
+  .navbar-custom .navbar-nav.mobile-nav-horizontal .nav-item {
+    flex: 0 0 auto;
   }
 
   .navbar-custom .nav-link,
   .navbar-custom.navbar-mb-style .nav-link {
-    height: auto !important;
-    min-height: 44px !important;
-    padding: 0.65rem 1rem !important;
-    display: flex !important;
+    height: 36px !important;
+    min-height: 36px !important;
+    padding: 0.35rem 0.65rem !important;
+    display: inline-flex !important;
     align-items: center !important;
-    justify-content: flex-start !important;
-    width: 100%;
-    white-space: normal !important;
-    border-bottom: none !important;
-    border-left: 3px solid transparent;
+    justify-content: center !important;
+    width: auto !important;
+    font-size: 0.76rem !important;
+    white-space: nowrap !important;
+    border-left: none !important;
+    border-bottom: 2px solid transparent !important;
+    border-radius: 4px 4px 0 0;
   }
 
   .navbar-custom .nav-link.active,
   .navbar-custom.navbar-mb-style .nav-link.active {
-    height: auto !important;
-    min-height: 44px !important;
-    background-color: var(--primary-light) !important;
-    border-left-color: var(--primary);
+    height: 36px !important;
+    min-height: 36px !important;
+    background-color: #ffffff !important;
+    color: var(--primary) !important;
+    border-bottom-color: var(--primary) !important;
   }
 
-  .navbar-custom .dropdown-menu {
-    border: none;
-    box-shadow: none;
-    background-color: var(--bg-light);
-    padding-left: 0.75rem;
-    margin-top: 0.25rem;
+  /* Prevent horizontal-scroll clipping of inner dropdown; use unclipped panel */
+  .navbar-custom .navbar-nav .dropdown-menu {
+    display: none !important;
+  }
+
+  .mobile-products-panel {
+    display: none;
+    width: 100%;
+    background-color: #ffffff;
+    border-top: 1px solid var(--border-color);
+    box-shadow: var(--shadow-lg);
+    padding: 0.6rem 0;
+  }
+
+  .mobile-products-panel.is-open {
+    display: block;
+  }
+
+  .mobile-products-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+    gap: 0.25rem;
+  }
+
+  .mobile-products-list .dropdown-item {
+    font-size: 0.82rem;
+    padding: 0.5rem 0.65rem;
+    border-radius: var(--radius-sm);
+    white-space: normal;
   }
 }
 

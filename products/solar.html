@@ -65,17 +65,25 @@
 
   <!-- Main Sticky Navigation Bar -->
   <nav class="navbar navbar-expand-xl navbar-custom navbar-mb-style">
-    <div class="container">
-      <a class="navbar-brand d-flex d-xl-none align-items-center" href="../index.html">
-        <img src="../assets/logo/logo-transparent.png" alt="A2E Power System Logo" class="navbar-brand-logo" width="150" height="42">
-      </a>
-      
-      <button class="navbar-toggler border-0 shadow-none p-2 ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
-        <i class="bi bi-list fs-1 text-navy"></i>
-      </button>
+    <div class="container flex-wrap flex-xl-nowrap">
+      <!-- Mobile Brand + Quick Action Bar (Visible below xl) -->
+      <div class="mobile-brand-bar d-flex d-xl-none justify-content-between align-items-center w-100 py-2">
+        <a class="navbar-brand m-0 p-0 d-flex align-items-center" href="../index.html">
+          <img src="../assets/logo/logo-transparent.png" alt="A2E Power System Logo" class="navbar-brand-logo" width="145" height="40">
+        </a>
+        <div class="d-flex align-items-center gap-2">
+          <a href="https://wa.me/919940968373?text=Hello%20A2E%20Power%20System%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" class="btn btn-whatsapp btn-sm px-2 py-1 text-nowrap" style="min-height: 32px; font-size: 0.78rem;">
+            <i class="bi bi-whatsapp"></i> Chat
+          </a>
+          <a href="../enquiry.html" class="btn btn-primary-custom btn-sm px-2 py-1 text-nowrap" style="min-height: 32px; font-size: 0.78rem;">
+            <i class="bi bi-send-fill"></i> Enquiry
+          </a>
+        </div>
+      </div>
 
-      <div class="collapse navbar-collapse" id="navbarMain">
-        <ul class="navbar-nav me-auto align-items-xl-center">
+      <!-- Horizontal Navigation Menu (Horizontal on BOTH Desktop & Mobile) -->
+      <div class="navbar-collapse show" id="navbarMain">
+        <ul class="navbar-nav me-auto flex-row align-items-center mobile-nav-horizontal">
           <li class="nav-item">
             <a class="nav-link" href="../index.html">Home</a>
           </li>
@@ -114,19 +122,27 @@
           </li>
         </ul>
 
-        <!-- Mobile-only CTA row & Desktop Quick Hotline tag -->
-        <div class="d-flex d-xl-none flex-column flex-sm-row align-items-stretch align-items-sm-center gap-2 mt-3">
-          <a href="../enquiry.html" class="btn btn-primary-custom text-center">
-            <i class="bi bi-send-fill"></i> Enquiry Now
-          </a>
-          <a href="https://wa.me/919940968373?text=Hello%20A2E%20Power%20System%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" class="btn btn-whatsapp text-center">
-            <i class="bi bi-whatsapp"></i> Chat on WhatsApp
-          </a>
-        </div>
         <div class="d-none d-xl-flex align-items-center gap-2 text-muted small text-nowrap">
           <i class="bi bi-geo-alt-fill text-primary-custom"></i>
           <span class="fw-semibold text-navy">Hosur &bull; Trichy &bull; Chennai &bull; Madurai</span>
         </div>
+      </div>
+    </div>
+
+    <!-- Unclipped Mobile Products Dropdown Sheet (Visible below xl when toggled) -->
+    <div id="mobileProductsPanel" class="mobile-products-panel d-xl-none">
+      <div class="container">
+        <ul class="mobile-products-list">
+          
+                    <li><a class="dropdown-item" href="../products/lt-panels.html"><i class="bi bi-cpu text-primary-custom"></i> LT Panels (PCC, MCC, APFC)</a></li>
+                    <li><a class="dropdown-item" href="../products/ht-panels.html"><i class="bi bi-lightning-charge text-primary-custom"></i> HT Panels (11kV & 33kV VCB)</a></li>
+                    <li><a class="dropdown-item" href="../products/breakers.html"><i class="bi bi-shield-check text-primary-custom"></i> VCB & ACB Breakers Service</a></li>
+                    <li><a class="dropdown-item" href="../products/refurbishment.html"><i class="bi bi-wrench-adjustable text-primary-custom"></i> LT & HT Panel Refurbishment</a></li>
+                    <li><a class="dropdown-item active" href="../products/solar.html"><i class="bi bi-sun text-primary-custom"></i> Solar Panels & Mounting Supports</a></li>
+                    <li><a class="dropdown-item" href="../products/cable-trays.html"><i class="bi bi-distribute-vertical text-primary-custom"></i> Cable Trays (Ladder, Perforated)</a></li>
+                    <li><a class="dropdown-item" href="../products/electrical-services.html"><i class="bi bi-tools text-primary-custom"></i> Site Work & Electrician Work</a></li>
+                    <li><a class="dropdown-item" href="../products/ups.html"><i class="bi bi-battery-charging text-primary-custom"></i> Three Phase UPS & Battery Banks</a></li>
+        </ul>
       </div>
     </div>
   </nav>
